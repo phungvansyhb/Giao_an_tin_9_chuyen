@@ -166,3 +166,17 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
+
+
+---
+
+## [2026-11-22T04:49:00Z] — Prompt 13: Update Section 3.1 Binary Search Example to a 4-Step Trace
+- **Phase / Stage**: `CONSTRUCTION / Demo Teaching Deck Refinement`
+- **User Input**: `"ở bước 3.1, hãy tạo vi dụ mà tôi phải làm 4 bước mới ra được kết quả"`
+- **Clarifications / Decisions**:
+  - Updated slide `# 3.1. MINH HỌA` in [`slides/demo.md`](../slides/demo.md) to search `X = 27` in the 10-element sorted array `a = [2, 5, 8, 12, 16, 23, 27, 38, 56, 72]`.
+  - The trace takes exactly 4 steps (`M=4 → L=5`, `M=7 → R=6`, `M=5 → L=6`, `M=6 → TÌM THẤY!`), illustrating both narrowing directions (`L = mid + 1` and `R = mid - 1`) as well as the `L == R` boundary case.
+- **Artifacts & Files Updated**:
+  - [`slides/demo.md`](../slides/demo.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified exact 4-step trace with Python and verified `npx slidev build slides/demo.md`.
