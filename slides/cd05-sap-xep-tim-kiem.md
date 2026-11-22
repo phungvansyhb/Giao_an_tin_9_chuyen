@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào cả lớp! Hôm nay ta học kỹ thuật ăn điểm câu 3–4 đề chuyên: <u>Tìm kiếm nhị phân</u>.</li>
     <li><strong>Trò chơi đoán số:</strong> Đoán 1 số từ 1 đến 1,000,000 chỉ mất tối đa <u>bao nhiêu lần hỏi</u>?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: TỪ TÌM SỐ ĐẾN TÌM ĐÁP ÁN
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p>Đoán số từ 1 đến 10⁶ chỉ mất <strong>20 lần hỏi</strong> (<code>log₂(10⁶) ≈ 20</code>).</p>
   <p>👉 Ý tưởng: Nếu ta <u>đoán được đáp án</u> và kiểm tra xem đáp án đó có hợp lệ không → Ta tìm được đáp án tối ưu trong <code>O(N log(Range))</code>!</p>
 </div>
@@ -91,7 +91,7 @@ while l <= r:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán (Chặt gỗ EKO):</strong> Có <code>N ≤ 10⁵</code> cây cao <code>hᵢ</code>. Đặt lưỡi cưa ở độ cao <code>H</code> để thu ít nhất <code>M</code> mét gỗ. Tìm <u><code>H</code> lớn nhất</u>.</p>
   <ol>
     <li>Bước 1: Khoảng tìm kiếm <code>l = 0, r = max(h)</code>.</li>
@@ -103,7 +103,7 @@ while l <= r:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Có <code>N ≤ 10⁵</code> vị trí chuồng và <code>C</code> con bò. Xếp bò vào chuồng sao cho <u>khoảng cách nhỏ nhất giữa 2 con bất kỳ là lớn nhất</u>.</p>
 </div>

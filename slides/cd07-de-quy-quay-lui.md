@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào các em! Hôm nay thầy/cô cùng lớp khám phá nghệ thuật <u>Đệ quy &amp; Quay lui</u>.</li>
     <li><strong>Hỏi nhanh:</strong> Có bao nhiêu dãy nhị phân độ dài 3? (<code>000, 001, ...</code>)</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: VŨ KHÍ LẤY ĐIỂM SUBTASK
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p>Trong phòng thi, gặp bài khó chưa nghĩ ra DP hay Tham lam:</p>
   <p>👉 Đừng bỏ trắng! Viết <u>Quay lui (<code>N ≤ 20</code>)</u> để lấy ngay <strong>30–50% số điểm</strong>!</p>
 </div>
@@ -93,7 +93,7 @@ def permute(n: int):
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Chia <code>N ≤ 20</code> quả táo có khối lượng <code>pᵢ</code> thành 2 nhóm sao cho <u>chênh lệch tổng nhỏ nhất</u>.</p>
   <ol>
     <li>Bước 1: Tại quả táo thứ <code>i</code>, chỉ có 2 lựa chọn: vào nhóm 1 hoặc nhóm 2.</li>
@@ -105,7 +105,7 @@ def permute(n: int):
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho <code>N ≤ 20</code> số nguyên. Đếm số cách đặt dấu <code>+</code> hoặc <code>-</code> trước mỗi số để <u>tổng bằng S</u>.</p>
   <p><em>Ví dụ:</em> <code>[1, 1, 1, 1, 1], S = 3</code> → Có <u>5 cách</u>.</p>

@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào cả lớp! Hôm nay là chuyên đề quan trọng nhất để <u>đậu Chuyên Tin</u>: <strong>Quy hoạch động</strong>.</li>
     <li><strong>Hỏi nhanh:</strong> Tính số Fibonacci thứ 50 bằng đệ quy thường mất bao lâu?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: ĐỪNG TÍNH LẠI ĐIỀU ĐÃ BIẾT!
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p>Đệ quy thường tính lại <code>F(3), F(4)</code> hàng triệu lần!</p>
   <p>👉 <strong>Quy hoạch động:</strong> Lưu kết quả các bài toán con vào mảng <code>dp[]</code> để <u>mỗi trạng thái chỉ tính đúng 1 lần</u>!</p>
 </div>
@@ -97,7 +97,7 @@ def knapsack_01(weights: list[int], values: list[int], W: int) -> int:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Cầu thang có <code>N</code> bậc, mỗi bước đi 1, 2 hoặc 3 bậc. Đếm <u>số cách lên đỉnh</u>.</p>
   <ol>
     <li>Bước 1: <code>dp[0] = 1</code>, <code>dp[1] = 1</code>, <code>dp[2] = 2</code>.</li>
@@ -109,7 +109,7 @@ def knapsack_01(weights: list[int], values: list[int], W: int) -> int:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (20 phút tự làm):</strong></p>
   <p>Cho mảng <code>N ≤ 100</code> số nguyên dương. Kiểm tra xem có thể <u>chia mảng thành 2 tập con có tổng bằng nhau</u> không?</p>
   <p><em>Ví dụ:</em> <code>[1, 5, 11, 5]</code> → <code>True</code> (<code>[1, 5, 5]</code> và <code>[11]</code>).</p>

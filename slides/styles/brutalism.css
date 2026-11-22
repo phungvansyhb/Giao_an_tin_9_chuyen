@@ -4,10 +4,7 @@
   --brutal-bg: #F4F1EA;
   --brutal-ink: #0D0D0D;
   --brutal-yellow: #FFE500;
-  --brutal-cyan: #00E5FF;
   --brutal-lime: #C4FF00;
-  --brutal-red: #FF3B30;
-  --brutal-pink: #FF6AC1;
   --brutal-white: #FFFFFF;
   --brutal-border: 3px solid #0D0D0D;
   --brutal-shadow: 5px 5px 0px #0D0D0D;
@@ -31,12 +28,13 @@
   line-height: 1.42 !important;
 }
 
+/* Nhấn mạnh ý quan trọng bằng màu Lime */
 .slidev-layout u,
 .brutal-u {
   text-decoration: none;
-  border-bottom: 4px solid var(--brutal-red);
-  background: rgba(255, 229, 0, 0.45);
-  padding: 0 0.15rem;
+  border-bottom: 4px solid var(--brutal-ink);
+  background: var(--brutal-lime);
+  padding: 0 0.2rem;
   font-weight: 800;
 }
 
@@ -48,6 +46,7 @@
   background-size: 32px 32px;
 }
 
+/* Tiêu đề dùng màu Vàng */
 .slidev-layout h1 {
   font-weight: 900 !important;
   text-transform: uppercase;
@@ -73,7 +72,7 @@
   font-weight: 800 !important;
   text-transform: uppercase;
   font-size: 1.45rem !important;
-  background: var(--brutal-cyan);
+  background: var(--brutal-yellow);
   border: 2px solid var(--brutal-ink);
   box-shadow: var(--brutal-shadow-sm);
   padding: 0.25rem 0.65rem;
@@ -137,7 +136,7 @@
 .slidev-layout blockquote {
   background: var(--brutal-white) !important;
   border: var(--brutal-border) !important;
-  border-left: 10px solid var(--brutal-red) !important;
+  border-left: 10px solid var(--brutal-ink) !important;
   box-shadow: var(--brutal-shadow-sm);
   padding: 0.65rem 1rem !important;
   margin: 0.75rem 0 !important;
@@ -154,10 +153,10 @@
   margin-bottom: 0.75rem;
 }
 
-.brutal-card-yellow { background: var(--brutal-yellow); }
-.brutal-card-cyan { background: var(--brutal-cyan); }
-.brutal-card-lime { background: var(--brutal-lime); }
-.brutal-card-pink { background: var(--brutal-pink); }
+/* Nhấn mạnh ý bằng màu Lime */
+.brutal-card-lime {
+  background: var(--brutal-lime);
+}
 
 .brutal-badge {
   display: inline-block;
@@ -169,11 +168,6 @@
   padding: 0.2rem 0.55rem;
   border: 2px solid var(--brutal-ink);
   margin-right: 0.4rem;
-}
-
-.brutal-badge-red {
-  background: var(--brutal-red);
-  color: var(--brutal-white);
 }
 
 .brutal-badge-lime {
@@ -189,10 +183,10 @@
 }
 
 .brutal-warn {
-  background: #FFE4E1;
+  background: var(--brutal-lime);
   border: var(--brutal-border);
-  border-left: 10px solid var(--brutal-red);
+  border-left: 10px solid var(--brutal-ink);
   box-shadow: var(--brutal-shadow-sm);
   padding: 0.65rem 1rem;
-  font-weight: 600;
+  font-weight: 700;
 }

@@ -21,16 +21,11 @@
 
 ```css
 :root {
-  --brutal-bg: #F4F1EA;
-  --brutal-ink: #0D0D0D;
-  --brutal-yellow: #FFE500;
-  --brutal-cyan: #00E5FF;
-  --brutal-lime: #C4FF00;
-  --brutal-red: #FF3B30;
-  --brutal-pink: #FF6AC1;
-  --brutal-white: #FFFFFF;
-  --brutal-border: 3px solid #0D0D0D;
-  --brutal-shadow: 5px 5px 0px #0D0D0D;
+  --brutal-bg: #F4F1EA;      /* Nền slide */
+  --brutal-ink: #0D0D0D;     /* Chữ, viền, bóng đổ */
+  --brutal-yellow: #FFE500;  /* Tiêu đề & Cover */
+  --brutal-lime: #C4FF00;    /* Nhấn mạnh ý quan trọng */
+  --brutal-white: #FFFFFF;   /* Thẻ nội dung & bảng */
 }
 ```
 
@@ -38,4 +33,4 @@
 
 ## 3. Surface-by-Surface Component Specs
 1. **Cover Slide**: Cyber Yellow `#FFE500` grid background, white boxed `h1`, `.brutal-badge` topic tag.
-2. **Content Slide**: `.brutal-card` (white / yellow / cyan / lime / pink), `.brutal-grid-2` 2-column layout, `.brutal-warn` red-bordered trap alert.
+2. **Content Slide**: `.brutal-card` (white `#FFFFFF`), `.brutal-card-lime` / `.brutal-warn` / `<u>` (lime `#C4FF00` cho nhấn mạnh ý), tiêu đề `h1`/`h2` (yellow `#FFE500`).

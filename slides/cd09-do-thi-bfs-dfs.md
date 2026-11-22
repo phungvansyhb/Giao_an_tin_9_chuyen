@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào các em! Hôm nay lớp mình bước sang <u>Đồ thị (Graph)</u> — mô hình hóa mọi mạng lưới!</li>
     <li><strong>Hỏi nhanh:</strong> Bản đồ Google Maps tìm đường ngắn nhất dựa trên cấu trúc gì?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: TỪ MÊ CUNG ĐẾN ĐỒ THỊ
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p>Mỗi ngã tư là một <strong>đỉnh (Vertex)</strong>, mỗi con đường là một <strong>cạnh (Edge)</strong>.</p>
   <p>👉 Để đi hết mê cung hoặc tìm đường ngắn nhất, ta có 2 thuật toán: <u>DFS</u> (đi sâu hết cỡ) và <u>BFS</u> (loang từng lớp).</p>
 </div>
@@ -98,7 +98,7 @@ for dr, dc in dirs:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Cho lưới <code>M × N</code> gồm <code>'1'</code> (đất) và <code>'0'</code> (nước). Đếm <u>số hòn đảo</u>.</p>
   <ol>
     <li>Bước 1: Duyệt từng ô <code>(r, c)</code>; nếu là <code>'1'</code> và chưa thăm → tăng biến đếm.</li>
@@ -110,7 +110,7 @@ for dr, dc in dirs:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (20 phút tự làm):</strong></p>
   <p>Cho mê cung <code>M × N</code> có ô bắt đầu <code>'S'</code>, đích <code>'E'</code> và tường <code>'#'</code>. Tìm <u>số bước ít nhất</u> từ <code>S</code> đến <code>E</code> (hoặc <code>-1</code> nếu không đi được).</p>
 </div>

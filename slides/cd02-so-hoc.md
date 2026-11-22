@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào các em! Hôm nay thầy/cô cùng lớp chinh phục <u>Chuyên đề Số học</u>.</li>
     <li>Số học chiếm <u>30–40% số điểm</u> trong đề thi chuyên Tin cấp tỉnh!</li>
@@ -31,7 +31,7 @@ layout: cover
 
 # 2. LEAD-IN: ĐẾM ƯỚC CỦA 10¹²
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Câu hỏi gợi mở:</strong> Nếu đề bắt đếm số ước của <code>N = 10¹²</code>:</p>
   <ul>
     <li>Duyệt <code>1 → N</code> mất <code>10¹²</code> bước → <strong>Chạy mất 5 ngày!</strong></li>
@@ -104,7 +104,7 @@ def factorize(n: int):  # Ví dụ: 60 -> [(2, 2), (3, 1), (5, 1)]
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Đếm số nguyên tố trong đoạn <code>[L, R]</code> (<code>R ≤ 10⁶</code>) với <code>Q ≤ 10⁵</code> truy vấn.</p>
   <ol>
     <li>Bước 1: Dùng <u>Sàng Eratosthenes</u> đánh dấu nguyên tố đến <code>10⁶</code>.</li>
@@ -117,7 +117,7 @@ def factorize(n: int):  # Ví dụ: 60 -> [(2, 2), (3, 1), (5, 1)]
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho <code>N ≤ 10¹²</code>. Tìm số nguyên dương <u><code>K</code> nhỏ nhất</u> để <code>N × K</code> là <strong>số chính phương</strong>.</p>
   <p><em>Ví dụ:</em> <code>N = 12 = 2² × 3¹</code> → Cần nhân thêm <code>K = 3</code> để thành <code>36 = 6²</code>.</p>

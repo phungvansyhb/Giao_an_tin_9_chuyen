@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào cả lớp! Thầy/Cô cùng các em bước vào <u>Chuyên đề Mảng & Truy vấn đoạn</u>.</li>
     <li><strong>Hỏi nhanh:</strong> Tính tổng từ phần tử thứ <code>L</code> đến <code>R</code> bình thường mất độ phức tạp bao nhiêu?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: 10⁵ TRUY VẤN TÍNH TỔNG
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Tình huống:</strong> Mảng có <code>N = 10⁵</code> số và có <code>Q = 10⁵</code> câu hỏi tổng đoạn <code>[L, R]</code>.</p>
   <p>Nếu mỗi câu hỏi đều chạy vòng <code>for L → R</code>: mất <u>10¹⁰ phép tính → TLE</u>!</p>
   <p>👉 Làm sao trả lời mỗi câu hỏi chỉ trong <u>1 phép trừ</u>?</p>
@@ -96,7 +96,7 @@ def kadane(a: list[int]) -> int:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Có <code>Q ≤ 10⁵</code> thao tác cộng thêm <code>V</code> vào đoạn <code>[L, R]</code>. In ra mảng sau cùng.</p>
   <ol>
     <li>Bước 1: Tạo <u>Mảng hiệu</u> <code>diff</code> toàn số 0.</li>
@@ -109,7 +109,7 @@ def kadane(a: list[int]) -> int:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho mảng <code>N ≤ 10⁵</code> số nguyên. Đếm số đoạn con liên tiếp có <u>tổng chia hết cho K</u>.</p>
   <p><em>Gợi ý:</em> Nếu <code>P[R] % K == P[L-1] % K</code> thì đoạn <code>[L, R]</code> chia hết cho <code>K</code>!</p>

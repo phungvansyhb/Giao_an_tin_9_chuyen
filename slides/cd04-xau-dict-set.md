@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào các em! Hôm nay chúng ta học vũ khí mạnh nhất của Python: <u>Xâu & Bảng băm</u>.</li>
     <li><strong>Đố vui:</strong> Làm thế nào kiểm tra xâu <code>s</code> có đối xứng chỉ trong <u>1 dòng</u> Python?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: TÌM KIẾM TRONG 10⁵ PHẦN TỬ
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p><strong>So sánh tốc độ:</strong></p>
   <ul>
     <li><code>x in my_list</code> → Duyệt tuần tự <u><code>O(N)</code></u> (Chậm!).</li>
@@ -94,7 +94,7 @@ def mod_big_string(s: str, m: int) -> int:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Cho mảng <code>N ≤ 10⁵</code> (có cả số âm). Đếm số đoạn con có <u>tổng bằng K</u>.</p>
   <ol>
     <li>Bước 1: Tính tổng tiền tố <code>pref</code> khi duyệt từng phần tử.</li>
@@ -106,7 +106,7 @@ def mod_big_string(s: str, m: int) -> int:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho số nguyên dạng xâu <code>S</code> (<code>|S| ≤ 10⁵</code>). Xóa đúng <code>K</code> chữ số để được <u>số lớn nhất</u>.</p>
   <p><em>Ví dụ:</em> <code>S = "1432219", K = 3</code> → Kết quả: <code>"4329"</code> (không giữ thứ tự? Có giữ thứ tự ban đầu!).</p>

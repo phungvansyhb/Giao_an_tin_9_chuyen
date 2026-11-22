@@ -14,6 +14,8 @@ Tài liệu này quy định chuẩn sư phạm và hình thức trình bày b�
    - Mỗi khái niệm thuật toán phải đi kèm ví dụ cụ thể (input/output mẫu, bảng chạy tay hoặc code Python ngắn gọn).
 4. **Gạch chân các ý quan trọng**:
    - Dùng thẻ `<u>...</u>` (hoặc class `.brutal-u`) để gạch chân nổi bật từ khóa, điều kiện biên, công thức và bẫy hay gặp.
+5. **Bảng màu chuẩn (5 biến màu cố định)**:
+   - Chỉ sử dụng đúng 5 biến màu: `--brutal-bg: #F4F1EA` (nền), `--brutal-ink: #0D0D0D` (chữ/viền/bóng), `--brutal-yellow: #FFE500` (tiêu đề), `--brutal-lime: #C4FF00` (nhấn mạnh ý), `--brutal-white: #FFFFFF` (thẻ nội dung).
 
 ---
 

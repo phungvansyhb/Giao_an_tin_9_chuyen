@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & TÂM LÝ PHÒNG THI
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào các chiến binh! Chúng ta đã đi tới <u>2 buổi cuối cùng</u> trước kỳ thi!</li>
     <li><strong>Chia sẻ nhanh:</strong> Điều gì khiến các em lo lắng nhất khi bước vào phòng thi?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: TẠI SAO BẠN GIỎI VẪN RỚT, BẠN VỪA VẪN ĐẬU?
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p>Trong phòng thi 150 phút, thắng thua nằm ở <u>chiến thuật phân bổ thời gian</u>:</p>
   <p>Không bỏ sót điểm dễ ở Bài 1–2 và biết <strong>lấy điểm Subtask</strong> ở Bài 3–4!</p>
 </div>
@@ -63,7 +63,7 @@ layout: cover
 
 # 4. PRACTISE: PHÂN TÍCH ĐỀ MẪU CÙNG GIÁO VIÊN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Ví dụ Bài 2 (Đoạn con cân bằng):</strong> Cho dãy nhị phân <code>N ≤ 10⁵</code>. Tìm đoạn dài nhất có số <code>0</code> = số <code>1</code>.</p>
   <p><strong>Gợi ý tương tác:</strong> Đổi <code>0 → -1</code>, bài toán trở thành tìm đoạn dài nhất có <u>tổng bằng 0</u> (Prefix Sum + <code>dict</code>)!</p>
 </div>
@@ -72,7 +72,7 @@ layout: cover
 
 # 5. PRODUCTION: THI THỬ ĐỀ TỔNG HỢP (BUỔI 28)
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Học sinh tự làm 4 bài (90 phút) → Giáo viên chấm &amp; chữa (30 phút):</strong></p>
   <ol>
     <li><strong>Bài 1:</strong> Đếm số nguyên tố đối xứng trong <code>[L, R]</code> (<code>R ≤ 10⁶</code>).</li>

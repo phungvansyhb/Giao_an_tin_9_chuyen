@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào cả lớp! Hôm nay thầy/cô cùng các em học về <u>Thuật toán Tham lam</u>.</li>
     <li><strong>Hỏi nhanh:</strong> Khi đổi 180k thành ít tờ tiền nhất (100k, 50k, 20k, 10k), em chọn tờ nào trước?</li>
@@ -30,7 +30,7 @@ layout: cover
 
 # 2. LEAD-IN: KHI NÀO "THAM" LÀ ĐÚNG, KHI NÀO SAI?
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Ví dụ phản chứng:</strong> Nếu hệ tiền chỉ có mệnh giá <code>{1, 3, 4}</code> và cần đổi <strong>6</strong>:</p>
   <ul>
     <li>Tham lam (chọn lớn nhất): <code>4 + 1 + 1</code> → <u>3 tờ (SAI!)</u></li>
@@ -85,7 +85,7 @@ def min_connect(ropes: list[int]) -> int:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Có <code>N</code> bạn nam và <code>M</code> bạn nữ. Ghép tối đa số cặp sao cho <u><code>|h_nam - h_nu| ≤ K</code></u>.</p>
   <ol>
     <li>Bước 1: Sắp xếp tăng dần cả 2 mảng chiều cao.</li>
@@ -97,7 +97,7 @@ def min_connect(ropes: list[int]) -> int:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho <code>N ≤ 10⁵</code> cuộc họp <code>(start, end)</code>. Tính <u>số phòng họp tối thiểu</u> cần để tổ chức hết tất cả cuộc họp.</p>
 </div>

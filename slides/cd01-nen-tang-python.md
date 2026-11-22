@@ -19,7 +19,7 @@ layout: cover
 
 # 1. WARM-UP: CHÀO HỎI & LÀM QUEN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào mừng các em đến với khóa <u>Ôn thi Chuyên Tin 10 (Python)</u>!</li>
     <li><strong>Giới thiệu người dạy:</strong> Thầy/Cô đồng hành cùng lớp trong 28 buổi.</li>
@@ -31,7 +31,7 @@ layout: cover
 
 # 2. LEAD-IN: TẠI SAO CODE ĐÚNG VẪN BỊ 0 ĐIỂM?
 
-<div class="brutal-card brutal-card-cyan">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Tình huống:</strong> Đề cho <code>N = 10⁵</code> số. Hai bạn đều viết thuật toán đúng, nhưng:</p>
   <ul>
     <li>Bạn A dùng <code>input()</code> + 2 vòng <code>for</code> → <strong>TLE (0 điểm)</strong>.</li>
@@ -112,7 +112,7 @@ def count_pairs(a: list[int], k: int) -> int:
 
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
 
-<div class="brutal-card brutal-card-yellow">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Bài toán:</strong> Đọc file <code>CHANLE.INP</code> gồm <code>N ≤ 10⁵</code> số. Tính <u>tổng các số chẵn</u>.</p>
   <p><strong>Gợi ý tương tác:</strong></p>
   <ol>
@@ -125,7 +125,7 @@ def count_pairs(a: list[int], k: int) -> int:
 
 # 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
 
-<div class="brutal-card brutal-card-pink">
+<div class="brutal-card brutal-card-lime">
   <p><strong>Thử thách (15 phút tự làm):</strong></p>
   <p>Cho <code>N ≤ 10⁵</code> số nguyên. Đếm số bộ đôi <code>(i &lt; j)</code> sao cho <u><code>a[i] + a[j]</code> chia hết cho 3</u>.</p>
   <p><em>Gợi ý:</em> Xét số dư khi chia cho 3 (<code>0, 1, 2</code>) thay vì 2 vòng <code>for</code>!</p>

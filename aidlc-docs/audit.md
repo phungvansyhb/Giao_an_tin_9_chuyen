@@ -44,3 +44,20 @@
   - `slides/styles/brutalism.css`, `slides/cd01..cd10.md`
   - `giao-an/00-tong-quan-lo-trinh.md`, `aidlc-docs/audit.md`
 - **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:06:30Z] — Prompt 4: Restrict Neo-Brutalism Color Palette to 5 Variables
+- **Phase / Stage**: `CONSTRUCTION / Visual Design Token Refinement`
+- **User Input**: `"cập nhật lại color pallet : chỉ áp dụng 1 biến màu sau : --brutal-bg: #F4F1EA; --brutal-ink: #0D0D0D; --brutal-yellow: #FFE500; --brutal-lime: #C4FF00; --brutal-white: #FFFFFF; Trong đó màu vàng dành cho phần tiêu đề, mày lime dùng trong trường hợp cần nhấn mạnh ý"`
+- **Clarifications / Decisions**:
+  - Removed `--brutal-cyan`, `--brutal-red`, `--brutal-pink` from `slides/styles/brutalism.css`.
+  - Reserved `--brutal-yellow` (`#FFE500`) strictly for headings (`h1`, `h2`) and Cover background; used `--brutal-lime` (`#C4FF00`) for emphasis (`<u>`, `.brutal-u`, `.brutal-warn`, `.brutal-card-lime`, inline `code`).
+  - Updated all `slides/cd01..cd10.md` card classes accordingly.
+- **Artifacts & Files Updated**:
+  - [`slides/styles/brutalism.css`](../slides/styles/brutalism.css)
+  - [`slides/cd01..cd10.md`](../slides/cd01-nen-tang-python.md)
+  - [`aidlc-docs/inception/application-design/ui-design.md`](inception/application-design/ui-design.md)
+  - [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
