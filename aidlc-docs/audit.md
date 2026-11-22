@@ -112,3 +112,57 @@
 - **Artifacts & Files Updated**:
   - [`slides/demo.md`](../slides/demo.md), [`slides/styles/brutalism.css`](../slides/styles/brutalism.css), [`package.json`](../package.json), [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Verified `npx slidev build slides/demo.md` and pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:46:30Z] — Prompt 9: Reference Slidev Keyboard Shortcuts
+- **Phase / Stage**: `OPERATIONS / Documentation & Usage Support`
+- **User Input**: `"các phím tắt trong slidedev"`
+- **Clarifications / Decisions**:
+  - Provided the complete default keyboard shortcut reference for Slidev (`@slidev/cli` v51), including navigation, click animations (`v-click`), display/overview/dark mode, and presenter tips.
+  - Noted project-specific behavior in `slides/styles/brutalism.css` where `#slidev-goto-dialog` is hidden (affecting the `g` shortcut) and how to customize shortcuts via `setup/shortcuts.ts`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Answered directly from Slidev official documentation and workspace CSS inspection; no source code changes required.
+
+---
+
+## [2026-11-22T04:02:20Z] — Prompt 10: Standardize Section 3 Slide Headings to 3.1, 3.2, ...
+- **Phase / Stage**: `CONSTRUCTION / Slide Heading Format Standardization`
+- **User Input**: `"sửa lại các tiêu đề dùng dạng 3.1 , 3.2 ,... chứ không viết Presentation (ý 1)"`
+- **Clarifications / Decisions**:
+  - Replaced all `# 3. PRESENTATION (Ý N): ...` headings across all 11 Slidev decks (`slides/cd01..cd10.md` and `slides/demo.md`) with `# 3.1.`, `# 3.2.`, `# 3.3.`, `# 3.4.`.
+  - Standardized paired animation slides to `# 3.x. MINH HỌA: ...` and applied example slide in `cd01` to `# 3.4. VÍ DỤ: ...`.
+  - Updated [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md) to enforce `3.1.`, `3.2.`, ... numbering for Presentation slides going forward.
+- **Artifacts & Files Updated**:
+  - `slides/cd01-nen-tang-python.md` through `slides/cd10-tong-on-luyen-de.md`
+  - [`slides/demo.md`](../slides/demo.md)
+  - [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `rg "PRESENTATION" slides/` returns zero matches and reviewed full `git diff`.
+
+---
+
+## [2026-11-22T04:04:00Z] — Prompt 11: Remove `bisect` Library Section from Demo Slide Deck
+- **Phase / Stage**: `CONSTRUCTION / Demo Teaching Deck Refinement`
+- **User Input**: `"với bài demo bỏ phần dùng thư viện bisec cho tôi "`
+- **Clarifications / Decisions**:
+  - Removed slide `# 3.3. THƯ VIỆN BISECT TRONG PYTHON` from [`slides/demo.md`](../slides/demo.md).
+  - Renumbered `# 3.4. NHỊ PHÂN TRÊN ĐÁP ÁN` to `# 3.3. NHỊ PHÂN TRÊN ĐÁP ÁN`.
+  - Updated `# 4. PRACTISE` to a pure Binary Search guided exercise (finding the first occurrence of `X` in a sorted array with duplicates) instead of `bisect_left/bisect_right`.
+  - Updated `# 6. WRAP-UP` summary point 3 to remove `bisect` references.
+- **Artifacts & Files Updated**:
+  - [`slides/demo.md`](../slides/demo.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `rg -i "bisect" slides/demo.md` returns zero matches.
+
+---
+
+## [2026-11-22T04:06:30Z] — Prompt 12: Commit and Push Slide Heading & Demo Updates to GitHub
+- **Phase / Stage**: `OPERATIONS / Git Commit & Push`
+- **User Input**: `"commit và push"`
+- **Clarifications / Decisions**:
+  - Committed all updated slide headings (`3.1.`, `3.2.`, ...), removal of `bisect` from `slides/demo.md`, updated pedagogy rules, and AI-DLC audit entries, then pushed to `origin/main`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.

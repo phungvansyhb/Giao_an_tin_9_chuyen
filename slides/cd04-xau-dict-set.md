@@ -40,7 +40,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): XÂU BẤT BIẾN & ĐỐI XỨNG
+# 3.1. XÂU BẤT BIẾN & ĐỐI XỨNG
 
 <div class="brutal-card">
   <p><code>str</code> trong Python là <u>bất biến</u>. Khi ghép nhiều ký tự, dùng <code>list</code> rồi <code>"".join()</code>.</p>
@@ -59,7 +59,7 @@ def count_palindromes(s: str) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 2): DICT & COLLECTIONS.COUNTER
+# 3.2. DICT & COLLECTIONS.COUNTER
 
 <div class="brutal-card brutal-card-lime">
   <p><code>Counter(s)</code> đếm số lần xuất hiện mọi ký tự trong <code>O(N)</code>.</p>
@@ -75,7 +75,7 @@ def is_anagram(s1: str, s2: str) -> bool:
 
 ---
 
-# 3. PRESENTATION (Ý 3): SỐ SIÊU LỚN DẠNG XÂU
+# 3.3. SỐ SIÊU LỚN DẠNG XÂU
 
 <div class="brutal-warn">
   <u>BẪY PYTHON 3.11+:</u> <code>int(s)</code> với xâu dài &gt; 4300 chữ số sẽ bị lỗi <code>ValueError</code>!

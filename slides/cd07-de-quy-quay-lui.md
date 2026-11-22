@@ -37,7 +37,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): KHUÔN MẪU QUAY LUI
+# 3.1. KHUÔN MẪU QUAY LUI
 
 <div class="brutal-card">
   <p>Mọi hàm quay lui đều có: <u>Điều kiện dừng</u> + <u>Thử &amp; Trả trạng thái</u>.</p>
@@ -60,7 +60,7 @@ def gen_binary(n: int):
 
 ---
 
-# 3. PRESENTATION (Ý 2): SINH HOÁN VỊ & N QUÂN HẬU
+# 3.2. SINH HOÁN VỊ & N QUÂN HẬU
 
 <div class="brutal-card brutal-card-lime">
   <p>Khi không được lặp phần tử → dùng mảng đánh dấu <code>used[v]</code> và <u>nhớ trả lại <code>False</code></u>!</p>
@@ -82,7 +82,7 @@ def permute(n: int):
 
 ---
 
-# 3. PRESENTATION (Ý 3): NHÁNH CẬN (CẮT TỈA)
+# 3.3. NHÁNH CẬN (CẮT TỈA)
 
 <div class="brutal-card">
   <p><u>Nguyên tắc:</u> Nếu nhánh đang đi chắc chắn <strong>tệ hơn</strong> kết quả tốt nhất <code>best</code> → <u><code>return</code> ngay!</u></p>

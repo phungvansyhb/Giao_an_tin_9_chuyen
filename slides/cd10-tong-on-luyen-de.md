@@ -37,7 +37,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): CHIẾN THUẬT 150 PHÚT
+# 3.1. CHIẾN THUẬT 150 PHÚT
 
 | Bài thi | Dạng thường gặp | Thời gian | Mục tiêu |
 |---|---|---|---|
@@ -48,7 +48,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 2): CHECKLIST CHỐNG MẤT ĐIỂM OAN
+# 3.2. CHECKLIST CHỐNG MẤT ĐIỂM OAN
 
 <div class="brutal-card brutal-card-lime">
   <ol>

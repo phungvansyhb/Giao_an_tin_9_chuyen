@@ -27,7 +27,7 @@ Mỗi buổi học / bộ slide giảng dạy phải tuân thủ đúng trình t
 
 1. **Warm-up**: Chào hỏi, giới thiệu người dạy, tạo không khí thoải mái đầu buổi.
 2. **Lead-in**: Gợi mở chủ đề thông qua bài toán thực tế, câu hỏi tình huống hoặc liên kết từ kiến thức cũ.
-3. **Presentation**: Trình bày nội dung chủ đề (chia nhỏ **mỗi slide 1 ý chính**, có **nhiều ví dụ** và **gạch chân** ý trọng tâm).
+3. **Presentation**: Trình bày nội dung chủ đề (chia nhỏ **mỗi slide 1 ý chính**, có **nhiều ví dụ** và **gạch chân** ý trọng tâm). Đánh số tiêu đề dạng `3.1.`, `3.2.`, `3.3.`... (và `3.x. MINH HỌA:` cho slide animation đi kèm), **không** viết dạng `3. Presentation (Ý 1)`.
 4. **Practise**: Bài tập có hướng dẫn, tương tác trực tiếp giữa giáo viên và học sinh (gợi ý từng bước, viết code mẫu cùng lớp).
 5. **Production**: Bài tập để học sinh **tự suy luận** và làm độc lập $\rightarrow$ giáo viên chữa bài, phân tích lỗi sai.
 6. **Wrap-up**: Tóm tắt nội dung cốt lõi của bài học + giao **BTVN** (phân hóa Cơ bản – Khá – Nâng cao).

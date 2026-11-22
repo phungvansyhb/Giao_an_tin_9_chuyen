@@ -37,7 +37,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): DP 1D — BÀI TOÁN ĐỔI TIỀN
+# 3.1. DP 1D — BÀI TOÁN ĐỔI TIỀN
 
 <div class="brutal-card">
   <p><u>Trạng thái:</u> <code>dp[x]</code> = số đồng xu ít nhất tạo tổng <code>x</code>.</p>
@@ -56,7 +56,7 @@ def min_coins(coins: list[int], S: int) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 2): DÃY CON TĂNG DÀI NHẤT (LIS)
+# 3.2. DÃY CON TĂNG DÀI NHẤT (LIS)
 
 <div class="brutal-card brutal-card-lime">
   <p><strong>Ví dụ:</strong> <code>[10, 9, 2, 5, 3, 7, 101]</code> → LIS là <code>[2, 3, 7, 101]</code> (độ dài <u>4</u>).</p>
@@ -77,7 +77,7 @@ def lis_nlogn(a: list[int]) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 3): CÁI TÚI KNAPSACK 0/1
+# 3.3. CÁI TÚI KNAPSACK 0/1
 
 <div class="brutal-warn">
   <u>BẪY KINH ĐIỂN:</u> Tối ưu mảng 1D cho Knapsack 0/1 phải duyệt <code>w</code> <strong>NGƯỢC</strong> từ <code>W</code> về <code>wᵢ</code> để mỗi vật chỉ chọn 1 lần!

@@ -38,7 +38,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): MẢNG CỘNG DỒN (PREFIX SUM)
+# 3.1. MẢNG CỘNG DỒN (PREFIX SUM)
 
 <div class="brutal-card">
   <p>Đặt <code>P[i] = A[1] + A[2] + ... + A[i]</code> (với <code>P[0] = 0</code>).</p>
@@ -54,7 +54,7 @@ ans = pref[r] - pref[l - 1]
 
 ---
 
-# 3. PRESENTATION (ANIMATION): PREFIX SUM A = [2, 5, 1, 4]
+# 3.1. MINH HỌA: PREFIX SUM A = [2, 5, 1, 4]
 
 <p>Theo dõi mảng <code>pref</code> được xây dựng và trả lời truy vấn <code>[2, 4]</code>:</p>
 
@@ -68,7 +68,7 @@ ans = pref[r] - pref[l - 1]
 
 ---
 
-# 3. PRESENTATION (Ý 2): HAI CON TRỎ (TWO POINTERS)
+# 3.2. HAI CON TRỎ (TWO POINTERS)
 
 <div class="brutal-card brutal-card-lime">
   <p>Dùng 2 chỉ số <code>l</code> và <code>r</code> di chuyển <u>đơn điệu (chỉ tăng, không lùi)</u>.</p>
@@ -88,7 +88,7 @@ def longest_subarray(a: list[int], s: int) -> int:
 
 ---
 
-# 3. PRESENTATION (ANIMATION): HAI CON TRỎ A = [3, 1, 2, 4], S = 5
+# 3.2. MINH HỌA: HAI CON TRỎ A = [3, 1, 2, 4], S = 5
 
 <p>Tìm đoạn con dài nhất có tổng <code>≤ 5</code>:</p>
 
@@ -101,7 +101,7 @@ def longest_subarray(a: list[int], s: int) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 3): THUẬT TOÁN KADANE
+# 3.3. THUẬT TOÁN KADANE
 
 <div class="brutal-card">
   <p>Tìm đoạn con liên tiếp có <strong>tổng lớn nhất</strong> (kể cả khi mảng có <u>số âm</u>).</p>
@@ -118,7 +118,7 @@ def kadane(a: list[int]) -> int:
 
 ---
 
-# 3. PRESENTATION (ANIMATION): KADANE A = [-2, 4, -1, 2]
+# 3.3. MINH HỌA: KADANE A = [-2, 4, -1, 2]
 
 <p>Mỗi bước quyết định: <strong>nối tiếp đoạn cũ</strong> (<code>cur + x</code>) hay <strong>bắt đầu đoạn mới</strong> (<code>x</code>)?</p>
 

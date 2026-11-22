@@ -37,7 +37,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): SẮP XẾP TÙY BIẾN (KEY)
+# 3.1. SẮP XẾP TÙY BIẾN (KEY)
 
 <div class="brutal-card">
   <p>Python dùng Timsort <code>O(N log N)</code>. Có thể sắp xếp nhiều tiêu chí bằng <u><code>tuple</code></u>.</p>
@@ -52,7 +52,7 @@ students.sort(key=lambda x: (-x[0], x[1]))
 
 ---
 
-# 3. PRESENTATION (Ý 2): THƯ VIỆN BISECT (O(log N))
+# 3.2. THƯ VIỆN BISECT (O(log N))
 
 <div class="brutal-card brutal-card-lime">
   <p><u>Điều kiện bắt buộc:</u> Mảng phải <strong>đã sắp xếp</strong>!</p>
@@ -71,7 +71,7 @@ count_2 = bisect_right(a, 2) - bisect_left(a, 2)  # 4 - 1 = 3
 
 ---
 
-# 3. PRESENTATION (ANIMATION Ý 2): BISECT_LEFT(A, 2)
+# 3.2. MINH HỌA: BISECT_LEFT(A, 2)
 
 <p>Tìm vị trí đầu tiên <code>≥ 2</code> trong <code>a = [1, 2, 2, 2, 5]</code> (<code>l = 0, r = 5</code>):</p>
 
@@ -84,7 +84,7 @@ count_2 = bisect_right(a, 2) - bisect_left(a, 2)  # 4 - 1 = 3
 
 ---
 
-# 3. PRESENTATION (Ý 3): TÌM KIẾM NHỊ PHÂN TRÊN ĐÁP ÁN
+# 3.3. TÌM KIẾM NHỊ PHÂN TRÊN ĐÁP ÁN
 
 <div class="brutal-card">
   <p><u>Dấu hiệu:</u> Đề hỏi <em>"Nhỏ nhất của lớn nhất"</em> hoặc <em>"Lớn nhất của nhỏ nhất"</em>.</p>
@@ -102,7 +102,7 @@ while l <= r:
 
 ---
 
-# 3. PRESENTATION (ANIMATION Ý 3): CHIA MẢNG K = 2
+# 3.3. MINH HỌA: CHIA MẢNG K = 2
 
 <p>Chạy BS on Answer với <code>a = [7, 2, 5, 10, 8]</code> (<code>l = 10, r = 32</code>):</p>
 

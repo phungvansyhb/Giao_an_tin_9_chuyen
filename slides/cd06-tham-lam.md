@@ -42,7 +42,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): BÀI TOÁN XẾP LỊCH PHÒNG HỌP
+# 3.1. BÀI TOÁN XẾP LỊCH PHÒNG HỌP
 
 <div class="brutal-card">
   <p>Chọn nhiều cuộc họp nhất không giao nhau. <u>Quy tắc vàng:</u> Sắp xếp tăng dần theo <strong>thời gian kết thúc</strong> <code>end</code>!</p>
@@ -61,7 +61,7 @@ def max_meetings(intervals: list[tuple[int, int]]) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 2): THAM LAM VỚI HEAPQ
+# 3.2. THAM LAM VỚI HEAPQ
 
 <div class="brutal-card brutal-card-lime">
   <p><code>heapq</code> trong Python là <u>Min-Heap</u> (lấy min trong <code>O(log N)</code>).</p>

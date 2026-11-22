@@ -43,7 +43,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): FAST I/O TRONG PYTHON
+# 3.1. FAST I/O TRONG PYTHON
 
 <div class="brutal-card">
   <p><u>Không dùng <code>input()</code></u> khi <code>N ≥ 10⁴</code> vì rất chậm và dễ lỗi xuống dòng.</p>
@@ -61,7 +61,7 @@ print(sum(arr))
 
 ---
 
-# 3. PRESENTATION (Ý 2): ĐỌC / GHI FILE (.INP / .OUT)
+# 3.2. ĐỌC / GHI FILE (.INP / .OUT)
 
 <div class="brutal-card brutal-card-lime">
   <p>Nhiều đề thi tỉnh chấm bằng file! Chỉ cần <u>thêm 2 dòng chuyển hướng</u> ở đầu hàm:</p>
@@ -79,7 +79,7 @@ def solve():
 
 ---
 
-# 3. PRESENTATION (Ý 3): GIỚI HẠN N CHO PYTHON (1 GIÂY)
+# 3.3. GIỚI HẠN N CHO PYTHON (1 GIÂY)
 
 <div class="brutal-warn">
   Python an toàn ở khoảng <u>2 × 10⁶ phép tính / giây</u> (chậm hơn C++).
@@ -94,7 +94,7 @@ def solve():
 
 ---
 
-# 3. PRESENTATION (VÍ DỤ): ĐẾM CẶP TỔNG BẰNG K
+# 3.4. VÍ DỤ: ĐẾM CẶP TỔNG BẰNG K
 
 <p><strong>Ví dụ:</strong> Cho mảng <code>[1, 5, 7, -1, 5]</code>, <code>K = 6</code> → Có <u>3 cặp</u>: <code>(1,5), (1,5), (7,-1)</code>.</p>
 

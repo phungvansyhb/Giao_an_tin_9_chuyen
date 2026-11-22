@@ -43,7 +43,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): BẢN CHẤT BINARY SEARCH
+# 3.1. BẢN CHẤT BINARY SEARCH
 
 <div class="brutal-card">
   <p><u>Nguyên lý:</u> So sánh với phần tử ở giữa <code>mid</code> để <strong>loại bỏ ngay một nửa</strong> mảng sau mỗi bước.</p>
@@ -58,7 +58,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (ANIMATION): TÌM X = 23
+# 3.1. MINH HỌA: TÌM X = 23
 
 <p>Mảng đã sắp xếp: <code>a = [2, 5, 8, 12, 16, 23, 38, 56]</code> — Bấm xem từng bước:</p>
 
@@ -84,7 +84,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 2): CODE PYTHON CHUẨN
+# 3.2. CODE PYTHON CHUẨN
 
 <div class="brutal-card">
   <p><u>Lưu ý bẫy:</u> Phải cập nhật <code>l = mid + 1</code> và <code>r = mid - 1</code> để <strong>không lặp vô tận</strong>!</p>
@@ -104,26 +104,7 @@ def binary_search(a: list[int], x: int) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 3): THƯ VIỆN BISECT TRONG PYTHON
-
-<div class="brutal-card">
-  <p>Python có sẵn module <code>bisect</code> viết bằng C cực nhanh (<code>O(log N)</code>):</p>
-  <ul>
-    <li><u><code>bisect_left(a, x)</code></u>: Vị trí đầu tiên có giá trị <code>≥ x</code>.</li>
-    <li><u><code>bisect_right(a, x)</code></u>: Vị trí đầu tiên có giá trị <code>&gt; x</code>.</li>
-  </ul>
-</div>
-
-```python {1-4|2|3|4|all}
-from bisect import bisect_left, bisect_right
-a = [1, 2, 2, 2, 5, 8]
-# Đếm số lần xuất hiện của số 2 trong O(log N):
-cnt = bisect_right(a, 2) - bisect_left(a, 2)   # 4 - 1 = 3
-```
-
----
-
-# 3. PRESENTATION (Ý 4): NHỊ PHÂN TRÊN ĐÁP ÁN
+# 3.3. NHỊ PHÂN TRÊN ĐÁP ÁN
 
 <div class="brutal-card brutal-card-lime">
   <p><u>Dấu hiệu đề thi chuyên:</u> Hỏi <em>"Tìm giá trị NHỎ NHẤT của LỚN NHẤT"</em> (hoặc ngược lại).</p>
@@ -140,13 +121,13 @@ cnt = bisect_right(a, 2) - bisect_left(a, 2)   # 4 - 1 = 3
 # 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN (6 PHÚT)
 
 <div class="brutal-card">
-  <p><strong>Bài toán:</strong> Cho mảng <code>N ≤ 10⁵</code> số nguyên và <code>Q ≤ 10⁵</code> truy vấn. Mỗi truy vấn hỏi: Có bao nhiêu số nằm trong đoạn <u><code>[L, R]</code></u>?</p>
-  <p><strong>Ví dụ:</strong> <code>a = [5, 1, 8, 3, 5]</code>, hỏi đoạn <code>[2, 5]</code> → Có <u>3 số</u> (<code>3, 5, 5</code>).</p>
+  <p><strong>Bài toán:</strong> Cho mảng <code>N ≤ 10⁵</code> số nguyên <strong>đã sắp xếp tăng dần</strong> (có thể trùng nhau). Tìm <u>vị trí xuất hiện ĐẦU TIÊN</u> của <code>X</code> (nếu không có in <code>-1</code>).</p>
+  <p><strong>Ví dụ:</strong> <code>a = [1, 2, 2, 2, 5, 8]</code>, <code>X = 2</code> → Vị trí đầu tiên là <u><code>index = 1</code></u>.</p>
 </div>
 
 <div class="brutal-trace">
-  <div v-click class="brutal-step">Bước 1 (Tương tác): Trước khi dùng bisect ta cần làm gì? → a.sort()</div>
-  <div v-click class="brutal-step brutal-step-lime">Bước 2 (Công thức): bisect_right(a, R) - bisect_left(a, L)</div>
+  <div v-click class="brutal-step">Bước 1 (Tương tác): Nếu gặp a[mid] == X mà return ngay thì sao? → Có thể bỏ sót phần tử bằng X ở bên trái!</div>
+  <div v-click class="brutal-step brutal-step-lime">Bước 2 (Cách xử lý): Khi a[mid] == X → Lưu ans = mid, rồi ép r = mid - 1 để tìm tiếp bên trái!</div>
 </div>
 
 ---
@@ -171,7 +152,7 @@ cnt = bisect_right(a, 2) - bisect_left(a, 2)   # 4 - 1 = 3
   <ul>
     <li><u>Ghi nhớ 1:</u> Điều kiện tiên quyết của Binary Search là dữ liệu <strong>có thứ tự / đơn điệu</strong>.</li>
     <li><u>Ghi nhớ 2:</u> Độ phức tạp <code>O(log N)</code> — chạy tức thì với <code>N = 10⁹</code>.</li>
-    <li><u>Ghi nhớ 3:</u> Dùng <code>bisect_left / bisect_right</code> trên mảng và <code>check(mid)</code> khi nhị phân đáp án.</li>
+    <li><u>Ghi nhớ 3:</u> Khi tìm vị trí biên hoặc <strong>nhị phân trên đáp án</strong> → lưu <code>ans = mid</code> rồi tiếp tục thu hẹp khoảng tìm kiếm.</li>
   </ul>
 </div>
 

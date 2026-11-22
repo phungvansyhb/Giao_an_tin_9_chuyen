@@ -37,7 +37,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): DFS BẰNG STACK (TRÁNH TRÀN ĐỆ QUY)
+# 3.1. DFS BẰNG STACK (TRÁNH TRÀN ĐỆ QUY)
 
 <div class="brutal-card">
   <p>Biểu diễn đồ thị bằng <u>Danh sách kề</u> <code>adj[u]</code> (<code>O(V + E)</code>).</p>
@@ -56,7 +56,7 @@ def dfs_component(s: int, adj: list[list[int]], vis: list[bool]):
 
 ---
 
-# 3. PRESENTATION (Ý 2): BFS & ĐƯỜNG ĐI NGẮN NHẤT
+# 3.2. BFS & ĐƯỜNG ĐI NGẮN NHẤT
 
 <div class="brutal-card brutal-card-lime">
   <p>Trên đồ thị không trọng số, lần đầu BFS chạm tới <code>v</code> chính là <u>đường đi ngắn nhất</u>!</p>
@@ -79,7 +79,7 @@ def bfs(n: int, adj: list[list[int]], s: int) -> list[int]:
 
 ---
 
-# 3. PRESENTATION (Ý 3): LOANG TRÊN LƯỚI 2D
+# 3.3. LOANG TRÊN LƯỚI 2D
 
 <div class="brutal-warn">
   <u>BẪY HAY GẶP:</u> Phải đánh dấu <code>vis[nr][nc] = True</code> <strong>NGAY KHI ĐẨY VÀO QUEUE</strong> (nếu đánh dấu lúc lấy ra sẽ bị đẩy trùng!).

@@ -41,7 +41,7 @@ layout: cover
 
 ---
 
-# 3. PRESENTATION (Ý 1): ĐẾM ƯỚC TRONG O(√N)
+# 3.1. ĐẾM ƯỚC TRONG O(√N)
 
 <div class="brutal-card">
   <p>Các ước luôn đi thành cặp <code>(i, N // i)</code>. Chỉ cần duyệt <code>1 → math.isqrt(n)</code>.</p>
@@ -60,7 +60,7 @@ def count_divisors(n: int) -> int:
 
 ---
 
-# 3. PRESENTATION (ANIMATION): ĐẾM ƯỚC N = 36
+# 3.1. MINH HỌA: ĐẾM ƯỚC N = 36
 
 <p>Chạy thuật toán với <code>N = 36</code> (<code>isqrt(36) = 6</code>) — Bấm để xem từng bước:</p>
 
@@ -75,7 +75,7 @@ def count_divisors(n: int) -> int:
 
 ---
 
-# 3. PRESENTATION (Ý 2): SÀNG ERATOSTHENES
+# 3.2. SÀNG ERATOSTHENES
 
 <div class="brutal-card brutal-card-lime">
   <p>Dùng khi cần tìm nhiều số nguyên tố <code>≤ N</code> (<code>N ≤ 10⁶</code>).</p>
@@ -94,7 +94,7 @@ def sieve(n: int) -> bytearray:
 
 ---
 
-# 3. PRESENTATION (ANIMATION): SÀNG ĐẾN N = 12
+# 3.2. MINH HỌA: SÀNG ĐẾN N = 12
 
 <p>Mảng ban đầu: <code>[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]</code> (<code>isqrt(12) = 3</code>):</p>
 
@@ -107,7 +107,7 @@ def sieve(n: int) -> bytearray:
 
 ---
 
-# 3. PRESENTATION (Ý 3): PHÂN TÍCH TSNT & ĐỒNG DƯ
+# 3.3. PHÂN TÍCH TSNT & ĐỒNG DƯ
 
 <div class="brutal-card">
   <p>Lũy thừa nhanh <code>aᵇ mod M</code> trong Python: dùng sẵn <u><code>pow(a, b, M)</code></u> (<code>O(log b)</code>).</p>
@@ -128,7 +128,7 @@ def factorize(n: int):
 
 ---
 
-# 3. PRESENTATION (ANIMATION): PHÂN TÍCH N = 60
+# 3.3. MINH HỌA: PHÂN TÍCH N = 60
 
 <p>Chạy thuật toán phân tích <code>N = 60</code> thành thừa số nguyên tố:</p>
 
