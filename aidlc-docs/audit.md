@@ -61,3 +61,15 @@
   - [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md)
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:16:00Z] — Prompt 5: Hide Top-Right Slidev Goto/Outline Dialog
+- **Phase / Stage**: `CONSTRUCTION / Slide UI Polish`
+- **User Input**: `"ẩnb giúp mình"` (regarding hiding `#slidev-goto-dialog` outline at top-right)
+- **Clarifications / Decisions**:
+  - Added `#slidev-goto-dialog { display: none !important; }` to `slides/styles/brutalism.css` to permanently hide the top-right Goto/Outline popup across all 10 decks.
+- **Artifacts & Files Updated**:
+  - [`slides/styles/brutalism.css`](../slides/styles/brutalism.css)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Committed and pushed to `origin/main`.

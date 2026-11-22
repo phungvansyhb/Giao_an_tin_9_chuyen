@@ -190,3 +190,8 @@
   padding: 0.65rem 1rem;
   font-weight: 700;
 }
+
+/* Ẩn khung Goto / Outline ở góc trên bên phải */
+#slidev-goto-dialog {
+  display: none !important;
+}
