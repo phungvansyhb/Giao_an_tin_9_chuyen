@@ -1,0 +1,22 @@
+{
+  "name": "giao-an-chuyen-tin-python",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bộ giáo án và slide Slidev phong cách Brutalism ôn thi chuyên Tin lớp 9 vào 10 bằng Python",
+  "scripts": {
+    "dev:cd01": "slidev slides/cd01-nen-tang-python.md --open",
+    "dev:cd02": "slidev slides/cd02-so-hoc.md --open",
+    "dev:cd03": "slidev slides/cd03-mang-prefix-sum.md --open",
+    "dev:cd04": "slidev slides/cd04-xau-dict-set.md --open",
+    "dev:cd05": "slidev slides/cd05-sap-xep-tim-kiem.md --open",
+    "dev:cd06": "slidev slides/cd06-tham-lam.md --open",
+    "dev:cd07": "slidev slides/cd07-de-quy-quay-lui.md --open",
+    "dev:cd08": "slidev slides/cd08-quy-hoach-dong.md --open",
+    "dev:cd09": "slidev slides/cd09-do-thi-bfs-dfs.md --open",
+    "dev:cd10": "slidev slides/cd10-tong-on-luyen-de.md --open"
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.0.0",
+    "@slidev/theme-default": "latest"
+  }
+}
