@@ -9,37 +9,49 @@ layout: cover
 
 <div class="brutal-badge">CHUYÊN ĐỀ 04 • BUỔI 9–11</div>
 
-# XÂU KÝ TỰ & BẢNG BĂM (DICT / SET)
+# XÂU KÝ TỰ & DICT / SET
 
 <div class="brutal-card">
-  <strong>LỢI THẾ PYTHON:</strong> Xử lý xâu linh hoạt • Tra cứu <code>dict</code>/<code>set</code> trung bình <code>O(1)</code> • <code>collections.Counter</code>
+  Xử lý xâu Python • Tra cứu <code>O(1)</code> với <u><code>dict</code>, <code>set</code>, <code>Counter</code></u>
 </div>
 
 ---
 
-# 1. XỬ LÝ XÂU & XÂU ĐỐI XỨNG
+# 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-grid-2">
-<div class="brutal-card">
-  <h3>QUY TẮC VÀNG</h3>
+<div class="brutal-card brutal-card-yellow">
   <ul>
-    <li><code>str</code> là bất biến (immutable).</li>
-    <li>Kiểm tra đối xứng nhanh: <code>s == s[::-1]</code>.</li>
-    <li>Mã ASCII: <code>ord('a') = 97</code>, <code>ord('A') = 65</code>.</li>
+    <li>Chào các em! Hôm nay chúng ta học vũ khí mạnh nhất của Python: <u>Xâu & Bảng băm</u>.</li>
+    <li><strong>Đố vui:</strong> Làm thế nào kiểm tra xâu <code>s</code> có đối xứng chỉ trong <u>1 dòng</u> Python?</li>
   </ul>
 </div>
-<div class="brutal-card brutal-card-yellow">
-  <h3>MỞ RỘNG TỪ TÂM</h3>
-  <p>Đếm toàn bộ xâu con đối xứng trong <code>O(N²)</code> (cả tâm lẻ và tâm chẵn).</p>
+
+---
+
+# 2. LEAD-IN: TÌM KIẾM TRONG 10⁵ PHẦN TỬ
+
+<div class="brutal-card brutal-card-cyan">
+  <p><strong>So sánh tốc độ:</strong></p>
+  <ul>
+    <li><code>x in my_list</code> → Duyệt tuần tự <u><code>O(N)</code></u> (Chậm!).</li>
+    <li><code>x in my_set</code> hoặc <code>my_dict</code> → Bảng băm <u><code>O(1)</code></u> (Siêu nhanh!).</li>
+  </ul>
 </div>
+
+---
+
+# 3. PRESENTATION (Ý 1): XÂU BẤT BIẾN & ĐỐI XỨNG
+
+<div class="brutal-card">
+  <p><code>str</code> trong Python là <u>bất biến</u>. Khi ghép nhiều ký tự, dùng <code>list</code> rồi <code>"".join()</code>.</p>
+  <p><strong>Ví dụ đếm xâu con đối xứng</strong> (<code>"aba"</code> → <code>"a","b","a","aba"</code> = 4):</p>
 </div>
 
 ```python
 def count_palindromes(s: str) -> int:
     n, ans = len(s), 0
-    for center in range(2 * n - 1):
-        l = center // 2
-        r = l + center % 2
+    for c in range(2 * n - 1):
+        l = c // 2; r = l + c % 2
         while l >= 0 and r < n and s[l] == s[r]:
             ans += 1; l -= 1; r += 1
     return ans
@@ -47,46 +59,30 @@ def count_palindromes(s: str) -> int:
 
 ---
 
-# 2. BẢNG BĂM: DICT, SET & COUNTER
+# 3. PRESENTATION (Ý 2): DICT & COLLECTIONS.COUNTER
 
-<div class="brutal-grid-2">
-<div class="brutal-card brutal-card-cyan">
-  <h3>TẠI SAO DÙNG SET / DICT?</h3>
-  <ul>
-    <li><code>x in list</code> → <strong>O(N)</strong></li>
-    <li><code>x in set</code> / <code>dict</code> → <strong>O(1)</strong> trung bình!</li>
-  </ul>
-</div>
 <div class="brutal-card brutal-card-lime">
-  <h3>COLLECTIONS.COUNTER</h3>
-  <p>Đếm tần suất trong 1 dòng:</p>
-  <p><code>c = Counter(s)</code></p>
-</div>
+  <p><code>Counter(s)</code> đếm số lần xuất hiện mọi ký tự trong <code>O(N)</code>.</p>
+  <p><strong>Ví dụ:</strong> Kiểm tra 2 từ có phải <u>Anagram</u> (hoán vị của nhau, VD: <code>"listen"</code> & <code>"silent"</code>):</p>
 </div>
 
 ```python
-# Đếm số đoạn con liên tiếp có tổng bằng K (có cả số âm!)
-def subarray_sum_k(a: list[int], k: int) -> int:
-    cnt = {0: 1}
-    pref = ans = 0
-    for x in a:
-        pref += x
-        ans += cnt.get(pref - k, 0)
-        cnt[pref] = cnt.get(pref, 0) + 1
-    return ans
+from collections import Counter
+
+def is_anagram(s1: str, s2: str) -> bool:
+    return Counter(s1) == Counter(s2)
 ```
 
 ---
 
-# 3. SỐ SIÊU LỚN DẠNG XÂU & BẪY PYTHON 3.11+
+# 3. PRESENTATION (Ý 3): SỐ SIÊU LỚN DẠNG XÂU
 
 <div class="brutal-warn">
-  BẪY: <code>int(s)</code> với xâu dài &gt; 4300 chữ số sẽ báo lỗi <code>ValueError</code> ở Python 3.11+!
-  <br/>→ Duyệt từng ký tự hoặc dùng <code>sys.set_int_max_str_digits(0)</code>.
+  <u>BẪY PYTHON 3.11+:</u> <code>int(s)</code> với xâu dài &gt; 4300 chữ số sẽ bị lỗi <code>ValueError</code>!
 </div>
 
 ```python
-# Tính S % M với S là xâu số dài 10^5 chữ số
+# Ví dụ: Tính S % M với S dài 10^5 chữ số mà KHÔNG dùng int(s)
 def mod_big_string(s: str, m: int) -> int:
     rem = 0
     for ch in s:
@@ -96,13 +92,39 @@ def mod_big_string(s: str, m: int) -> int:
 
 ---
 
-# 4. BÀI TẬP THỰC HÀNH
+# 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
+
+<div class="brutal-card brutal-card-yellow">
+  <p><strong>Bài toán:</strong> Cho mảng <code>N ≤ 10⁵</code> (có cả số âm). Đếm số đoạn con có <u>tổng bằng K</u>.</p>
+  <ol>
+    <li>Bước 1: Tính tổng tiền tố <code>pref</code> khi duyệt từng phần tử.</li>
+    <li>Bước 2: Dùng <code>cnt = {0: 1}</code> đếm số lần <code>pref - K</code> đã xuất hiện!</li>
+  </ol>
+</div>
+
+---
+
+# 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
+
+<div class="brutal-card brutal-card-pink">
+  <p><strong>Thử thách (15 phút tự làm):</strong></p>
+  <p>Cho số nguyên dạng xâu <code>S</code> (<code>|S| ≤ 10⁵</code>). Xóa đúng <code>K</code> chữ số để được <u>số lớn nhất</u>.</p>
+  <p><em>Ví dụ:</em> <code>S = "1432219", K = 3</code> → Kết quả: <code>"4329"</code> (không giữ thứ tự? Có giữ thứ tự ban đầu!).</p>
+</div>
+
+<p>👉 Giáo viên gợi ý dùng <u>Stack</u> (<code>O(N)</code>) và chữa code chi tiết.</p>
+
+---
+
+# 6. WRAP-UP: TÓM TẮT & BTVN
+
+<div class="brutal-card brutal-card-lime">
+  <ul>
+    <li><u>Tóm tắt 1:</u> Luôn dùng <code>set</code>/<code>dict</code> thay <code>list</code> khi cần tra cứu nhanh.</li>
+    <li><u>Tóm tắt 2:</u> Không ép <code>int(s)</code> với số hàng vạn chữ số.</li>
+  </ul>
+</div>
 
 <div class="brutal-card">
-  <ol>
-    <li><strong>[Cơ bản]</strong> Đếm số phần tử phân biệt trong mảng <code>N ≤ 10⁵</code>; nén xâu <code>aaabb → a3b2</code>.</li>
-    <li><strong>[Khá]</strong> Nhóm các từ Anagram; tìm xâu con dài nhất không có ký tự lặp lại.</li>
-    <li><strong>[Khá]</strong> Xóa đúng <code>K</code> chữ số để tạo số lớn nhất (Stack <code>O(N)</code>).</li>
-    <li><strong>[Nâng cao]</strong> Đếm số đoạn con có tổng bằng <code>K</code> (mảng có số âm).</li>
-  </ol>
+  <strong>BTVN:</strong> Nhóm các từ Anagram; Tìm xâu con dài nhất không chứa ký tự lặp lại.
 </div>

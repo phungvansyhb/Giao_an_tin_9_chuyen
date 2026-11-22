@@ -12,96 +12,115 @@ layout: cover
 # SẮP XẾP & TÌM KIẾM NHỊ PHÂN
 
 <div class="brutal-card">
-  <strong>TRỌNG TÂM:</strong> Sắp xếp tùy biến <code>key</code> • Thư viện <code>bisect</code> • <strong>Binary Search on Answer</strong>
+  <code>sort(key=...)</code> • Thư viện <code>bisect</code> • <u>Binary Search on Answer</u>
 </div>
 
 ---
 
-# 1. SẮP XẾP TÙY BIẾN (TIMSORT O(N log N))
+# 1. WARM-UP: CHÀO HỎI & KHỞI ĐỘNG
 
-<div class="brutal-grid-2">
-<div class="brutal-card">
-  <h3>NHIỀU TIÊU CHÍ BẰNG TUPLE</h3>
-  <p><code>a.sort(key=lambda x: (-x[0], x[1]))</code></p>
-  <p>Điểm giảm dần, nếu bằng thì tên tăng dần.</p>
-</div>
 <div class="brutal-card brutal-card-yellow">
-  <h3>SO SÁNH TÙY BIẾN (cmp_to_key)</h3>
-  <p>Dùng khi tiêu chí phụ thuộc 2 phần tử ghép với nhau (VD: ghép số lớn nhất).</p>
-</div>
-</div>
-
-```python
-from functools import cmp_to_key
-
-def largest_number(nums: list[int]) -> str:
-    strs = list(map(str, nums))
-    strs.sort(key=cmp_to_key(lambda a, b: -1 if a + b > b + a else (1 if a + b < b + a else 0)))
-    res = "".join(strs)
-    return "0" if res[0] == "0" else res
-```
-
----
-
-# 2. TÌM KIẾM NHỊ PHÂN & BISECT
-
-<div class="brutal-card brutal-card-cyan">
-  <strong>ĐIỀU KIỆN TIÊN QUYẾT:</strong> Mảng phải <strong>ĐÃ SẮP XẾP</strong>! Độ phức tạp: <code>O(log N)</code>.
-</div>
-
-| Hàm `bisect` | Ý nghĩa |
-|---|---|
-| `bisect_left(a, x)` | Vị trí đầu tiên có `a[i] >= x` (`lower_bound`) |
-| `bisect_right(a, x)` | Vị trí đầu tiên có `a[i] > x` (`upper_bound`) |
-| Đếm số lượng `x` | `bisect_right(a, x) - bisect_left(a, x)` |
-
----
-
-# 3. TÌM KIẾM NHỊ PHÂN TRÊN ĐÁP ÁN (BS ON ANSWER)
-
-<div class="brutal-card brutal-card-lime">
-  <strong>DẤU HIỆU:</strong> *"Tìm giá trị NHỎ NHẤT của LỚN NHẤT"* hoặc *"LỚN NHẤT của NHỎ NHẤT"* + hàm <code>check(mid)</code> có tính đơn điệu!
-</div>
-
-```python
-# Chia mảng thành <= K đoạn sao cho tổng đoạn lớn nhất là nhỏ nhất
-def solve_split(a: list[int], k: int) -> int:
-    def check(limit: int) -> bool:
-        parts, cur = 1, 0
-        for x in a:
-            if cur + x > limit:
-                parts += 1; cur = x
-            else:
-                cur += x
-        return parts <= k
-
-    l, r = max(a), sum(a)
-    ans = r
-    while l <= r:
-        mid = (l + r) // 2
-        if check(mid): ans = mid; r = mid - 1
-        else: l = mid + 1
-    return ans
-```
-
----
-
-# 4. BÀI TẬP THỰC HÀNH & BẪY HAY GẶP
-
-<div class="brutal-grid-2">
-<div class="brutal-card">
-  <h3>BÀI TẬP</h3>
-  <ol>
-    <li><strong>[Cơ bản]</strong> Đếm phần tử trong <code>[L, R]</code> với Q truy vấn.</li>
-    <li><strong>[Khá]</strong> Chặt gỗ EKO lấy ít nhất M mét gỗ.</li>
-    <li><strong>[Nâng cao]</strong> Xếp bò vào chuồng (Aggressive Cows).</li>
-  </ol>
-</div>
-<div class="brutal-warn">
-  <h3>BẪY HAY GẶP</h3>
   <ul>
-    <li>Lặp vô tận khi cập nhật <code>l = mid</code> trong <code>while l &lt;= r</code>.</li>
-    <li>Cận <code>l, r</code> ban đầu quá hẹp (quên <code>r = 10¹⁸</code>).</li>
+    <li>Chào cả lớp! Hôm nay ta học kỹ thuật ăn điểm câu 3–4 đề chuyên: <u>Tìm kiếm nhị phân</u>.</li>
+    <li><strong>Trò chơi đoán số:</strong> Đoán 1 số từ 1 đến 1,000,000 chỉ mất tối đa <u>bao nhiêu lần hỏi</u>?</li>
   </ul>
 </div>
+
+---
+
+# 2. LEAD-IN: TỪ TÌM SỐ ĐẾN TÌM ĐÁP ÁN
+
+<div class="brutal-card brutal-card-cyan">
+  <p>Đoán số từ 1 đến 10⁶ chỉ mất <strong>20 lần hỏi</strong> (<code>log₂(10⁶) ≈ 20</code>).</p>
+  <p>👉 Ý tưởng: Nếu ta <u>đoán được đáp án</u> và kiểm tra xem đáp án đó có hợp lệ không → Ta tìm được đáp án tối ưu trong <code>O(N log(Range))</code>!</p>
+</div>
+
+---
+
+# 3. PRESENTATION (Ý 1): SẮP XẾP TÙY BIẾN (KEY)
+
+<div class="brutal-card">
+  <p>Python dùng Timsort <code>O(N log N)</code>. Có thể sắp xếp nhiều tiêu chí bằng <u><code>tuple</code></u>.</p>
+  <p><strong>Ví dụ:</strong> Xếp điểm giảm dần, bằng điểm thì tên tăng dần:</p>
+</div>
+
+```python
+students = [(9, "Binh"), (10, "An"), (9, "Anh")]
+students.sort(key=lambda x: (-x[0], x[1]))
+# Kết quả: [(10, 'An'), (9, 'Anh'), (9, 'Binh')]
+```
+
+---
+
+# 3. PRESENTATION (Ý 2): THƯ VIỆN BISECT (O(log N))
+
+<div class="brutal-card brutal-card-lime">
+  <p><u>Điều kiện bắt buộc:</u> Mảng phải <strong>đã sắp xếp</strong>!</p>
+  <ul>
+    <li><code>bisect_left(a, x)</code>: Vị trí đầu tiên <code>≥ x</code>.</li>
+    <li><code>bisect_right(a, x)</code>: Vị trí đầu tiên <code>&gt; x</code>.</li>
+  </ul>
+</div>
+
+```python
+from bisect import bisect_left, bisect_right
+a = [1, 2, 2, 2, 5]
+# Đếm số lần xuất hiện của số 2:
+count_2 = bisect_right(a, 2) - bisect_left(a, 2)  # 4 - 1 = 3
+```
+
+---
+
+# 3. PRESENTATION (Ý 3): TÌM KIẾM NHỊ PHÂN TRÊN ĐÁP ÁN
+
+<div class="brutal-card">
+  <p><u>Dấu hiệu:</u> Đề hỏi <em>"Nhỏ nhất của lớn nhất"</em> hoặc <em>"Lớn nhất của nhỏ nhất"</em>.</p>
+  <p><strong>Ví dụ:</strong> Chia mảng <code>[7, 2, 5, 10, 8]</code> thành <code>K = 2</code> đoạn để tổng đoạn lớn nhất nhỏ nhất → Đáp án <u>18</u>.</p>
+</div>
+
+```python
+l, r = max(a), sum(a)
+ans = r
+while l <= r:
+    mid = (l + r) // 2
+    if check(mid): ans = mid; r = mid - 1
+    else: l = mid + 1
+```
+
+---
+
+# 4. PRACTISE: BÀI TẬP CÓ HƯỚNG DẪN
+
+<div class="brutal-card brutal-card-yellow">
+  <p><strong>Bài toán (Chặt gỗ EKO):</strong> Có <code>N ≤ 10⁵</code> cây cao <code>hᵢ</code>. Đặt lưỡi cưa ở độ cao <code>H</code> để thu ít nhất <code>M</code> mét gỗ. Tìm <u><code>H</code> lớn nhất</u>.</p>
+  <ol>
+    <li>Bước 1: Khoảng tìm kiếm <code>l = 0, r = max(h)</code>.</li>
+    <li>Bước 2: Viết hàm <code>check(H)</code> tính tổng <code>max(0, hᵢ - H) &gt;= M</code>.</li>
+  </ol>
+</div>
+
+---
+
+# 5. PRODUCTION: HỌC SINH TỰ SUY LUẬN
+
+<div class="brutal-card brutal-card-pink">
+  <p><strong>Thử thách (15 phút tự làm):</strong></p>
+  <p>Có <code>N ≤ 10⁵</code> vị trí chuồng và <code>C</code> con bò. Xếp bò vào chuồng sao cho <u>khoảng cách nhỏ nhất giữa 2 con bất kỳ là lớn nhất</u>.</p>
+</div>
+
+<p>👉 Giáo viên gọi học sinh viết hàm <code>check(dist)</code> bằng <u>tham lam</u> và chữa lỗi cận <code>l, r</code>.</p>
+
+---
+
+# 6. WRAP-UP: TÓM TẮT & BTVN
+
+<div class="brutal-card brutal-card-lime">
+  <ul>
+    <li><u>Tóm tắt 1:</u> Dùng <code>bisect_left / right</code> để tìm kiếm nhanh trên mảng đã sắp xếp.</li>
+    <li><u>Tóm tắt 2:</u> BS on Answer = Xác định khoảng <code>[L, R]</code> + Hàm <code>check(mid)</code> đơn điệu.</li>
+  </ul>
+</div>
+
+<div class="brutal-card">
+  <strong>BTVN:</strong> Ghép số lớn nhất (<code>cmp_to_key</code>); Đếm số tam giác tạo được từ N thanh gỗ.
 </div>

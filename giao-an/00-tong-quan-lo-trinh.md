@@ -6,14 +6,15 @@
 - **Ngôn ngữ**: Python 3 (lưu ý tối ưu I/O, thư viện chuẩn `math`, `collections`, `bisect`, `heapq`, `sys`).
 - **Thời lượng**: **28 buổi** (khoảng 3.5 tháng, 2 buổi/tuần × 120 phút/buổi).
 
-## 2. Cấu trúc chuẩn một buổi học (120 phút)
-| Thời gian | Hoạt động | Mục tiêu |
-|---|---|---|
-| 00' – 15' | Chữa bài tập về nhà & Warm-up | Giải quyết lỗi sai phổ biến (TLE, WA, biên mảng, I/O) |
-| 15' – 50' | Lý thuyết trọng tâm + Demo trực tiếp | Hiểu bản chất thuật toán, phân tích độ phức tạp $O(\cdot)$ |
-| 50' – 75' | Ví dụ minh họa & Live-coding | Học sinh tự đề xuất ý tưởng trước khi giáo viên chốt code chuẩn |
-| 75' – 110' | Thực hành phân hóa (Cơ bản → Khá → Nâng cao) | Học sinh yếu làm chắc bài cơ bản; học sinh khá thử sức bài tối ưu |
-| 110' – 120' | Tổng kết, bẫy hay gặp & Giao BTVN | Hệ thống hóa mẹo nhận diện dạng bài |
+## 2. Cấu trúc chuẩn một buổi học 6 phần (120 phút)
+| Phần | Thời gian | Hoạt động | Mục tiêu |
+|---|---|---|---|
+| **1. Warm-up** | 00' – 05' | Chào hỏi, giới thiệu người dạy | Tạo không khí cởi mở, kết nối lớp học |
+| **2. Lead-in** | 05' – 15' | Gợi mở chủ đề qua tình huống / bài toán nhỏ | Kích thích tò mò, liên kết kiến thức cũ |
+| **3. Presentation** | 15' – 50' | Nội dung chủ đề (mỗi slide 1 ý chính + nhiều ví dụ) | Hiểu bản chất thuật toán, gạch chân ý trọng tâm |
+| **4. Practise** | 50' – 75' | Bài tập có hướng dẫn, tương tác cùng giáo viên | Học sinh nắm cách chuyển ý tưởng thành code Python |
+| **5. Production** | 75' – 110' | Bài tập để học sinh tự suy luận $\rightarrow$ Giáo viên chữa | Rèn tư duy độc lập & sửa lỗi TLE/WA tại chỗ |
+| **6. Wrap-up** | 110' – 120' | Tóm tắt nội dung bài + Giao BTVN phân hóa | Hệ thống hóa kiến thức & luyện tập ở nhà |
 
 ## 3. Lộ trình 28 buổi (10 Chuyên đề)
 

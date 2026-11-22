@@ -53,6 +53,7 @@ This repository follows the standard **AI-Driven Development Lifecycle (AI-DLC)*
 - [`instructions/`](instructions/core-workflow.md) — Detailed AI-DLC stage steering rules:
   - [`instructions/core-workflow.md`](instructions/core-workflow.md)
   - [`instructions/common/session-and-audit.md`](instructions/common/session-and-audit.md)
+  - [`instructions/common/slide-and-pedagogy-rules.md`](instructions/common/slide-and-pedagogy-rules.md)
   - [`instructions/inception/inception-rules.md`](instructions/inception/inception-rules.md)
   - [`instructions/construction/construction-rules.md`](instructions/construction/construction-rules.md)
   - [`instructions/operations/operations-rules.md`](instructions/operations/operations-rules.md)

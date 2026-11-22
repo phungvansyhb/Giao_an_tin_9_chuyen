@@ -20,7 +20,24 @@
   background-size: 24px 24px;
   color: var(--brutal-ink) !important;
   font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
-  padding: 2rem 2.5rem !important;
+  font-size: 1.45rem !important;
+  line-height: 1.42 !important;
+  padding: 1.75rem 2.25rem !important;
+}
+
+.slidev-layout p,
+.slidev-layout li {
+  font-size: 1.4rem !important;
+  line-height: 1.42 !important;
+}
+
+.slidev-layout u,
+.brutal-u {
+  text-decoration: none;
+  border-bottom: 4px solid var(--brutal-red);
+  background: rgba(255, 229, 0, 0.45);
+  padding: 0 0.15rem;
+  font-weight: 800;
 }
 
 .slidev-layout.cover,
@@ -43,19 +60,19 @@
   padding: 0.45rem 0.9rem;
   display: inline-block;
   margin-bottom: 1rem !important;
-  font-size: 1.85rem !important;
+  font-size: 2.15rem !important;
 }
 
 .slidev-layout.cover h1 {
   background: var(--brutal-white);
-  font-size: 2.5rem !important;
+  font-size: 2.75rem !important;
   padding: 0.75rem 1.25rem;
 }
 
 .slidev-layout h2 {
   font-weight: 800 !important;
   text-transform: uppercase;
-  font-size: 1.25rem !important;
+  font-size: 1.45rem !important;
   background: var(--brutal-cyan);
   border: 2px solid var(--brutal-ink);
   box-shadow: var(--brutal-shadow-sm);
@@ -66,7 +83,7 @@
 
 .slidev-layout h3 {
   font-weight: 800 !important;
-  font-size: 1.05rem !important;
+  font-size: 1.3rem !important;
   text-transform: uppercase;
   border-bottom: 3px solid var(--brutal-ink);
   padding-bottom: 0.15rem;
@@ -79,7 +96,7 @@
   box-shadow: var(--brutal-shadow) !important;
   border-radius: 0 !important;
   font-family: 'JetBrains Mono', 'Fira Code', monospace !important;
-  font-size: 0.85rem !important;
+  font-size: 1.05rem !important;
 }
 
 .slidev-layout code:not(pre code) {

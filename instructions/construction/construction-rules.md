@@ -14,7 +14,7 @@ For each Unit defined in [`aidlc-docs/inception/units/units.md`](../../aidlc-doc
 
 ### 2. Code & Content Generation
 - Write clean, modular files inside project source directories (`giao-an/`, `slides/`, `package.json`) and NEVER inside `aidlc-docs/`.
-- Respect architectural boundaries from `architecture.md` and visual tokens from `ui-design.md`.
+- Respect architectural boundaries from `architecture.md`, visual tokens from `ui-design.md`, and the 6-part pedagogical + >28pt slide formatting rules in [`instructions/common/slide-and-pedagogy-rules.md`](../common/slide-and-pedagogy-rules.md).
 
 ### 3. Build & Test Verification
 - Run the project verification command: `npx slidev build slides/cd01-nen-tang-python.md --out /tmp/slidev-test-dist` (and/or the modified `slides/cd*.md` deck).

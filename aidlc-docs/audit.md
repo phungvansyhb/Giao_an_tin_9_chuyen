@@ -29,3 +29,18 @@
   - Created [`.gitignore`](../.gitignore)
   - Updated [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Pushing initial commit to `origin/main`.
+
+---
+
+## [2026-11-22T02:55:30Z] — Prompt 3: Add 6-Part Teaching & Slide Formatting Rules to Instructions and Update Curriculum/Decks
+- **Phase / Stage**: `CONSTRUCTION / Slide & Pedagogy Rules Standardization`
+- **User Input**: `"quy tắc làm slide giảng dạy cần tuần thủ như sau: 1, hình thức : cỡ chữ tương ứng > 28 trên PPT, nhiều vú dụ, mỗi slide một ý chính rành mạch, gạch châm các ý quan trọng trong slide 2, nội dung bài giảng gồm 6 phần : 1, Warm-up : Chào hỏi , giới thiệu người dạy 2, Lead-in : Gợi mở chủ đề 3, Presentation: Nội dung chủ đề 4, Practise: Bài tập có hướng dẫn, tương tác 5, Production: Bài tập đề học sinh tự suy luận => giáo viên chữa 6, Wrap-up: Tóm tắt nội dung bài + BTVN Hãy thêm vào instructions và cập nhật giáo án"`
+- **Clarifications / Decisions**:
+  - Created [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md) codifying the 6-part lesson flow and >28pt single-idea slide rules.
+  - Updated [`slides/styles/brutalism.css`](../slides/styles/brutalism.css) with larger projector typography (`>= 1.4rem` body, `1.05rem` code) and `.brutal-u` / `<u>` key-point underline styling.
+  - Updated [`giao-an/00-tong-quan-lo-trinh.md`](../giao-an/00-tong-quan-lo-trinh.md) and all 10 Slidev decks (`slides/cd01`–`cd10`) to strictly follow the 6-part structure.
+- **Artifacts & Files Updated**:
+  - `instructions/common/slide-and-pedagogy-rules.md`, `AGENTS.md`, `instructions/construction/construction-rules.md`
+  - `slides/styles/brutalism.css`, `slides/cd01..cd10.md`
+  - `giao-an/00-tong-quan-lo-trinh.md`, `aidlc-docs/audit.md`
+- **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
