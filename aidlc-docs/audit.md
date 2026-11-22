@@ -99,3 +99,16 @@
   - [`slides/cd05-sap-xep-tim-kiem.md`](../slides/cd05-sap-xep-tim-kiem.md)
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:32:30Z] — Prompt 8: Create 30-Minute Teaching Demo Slidev Deck (Binary Search)
+- **Phase / Stage**: `CONSTRUCTION / Demo Teaching Deck`
+- **User Input**: `"tôi cần làm 1 slide để dạy thử khoảng 30 ph, hãy chọn chủ đề binary search, trình bày chuẩn format cho tôi vào lưu tên là demo"`
+- **Clarifications / Decisions**:
+  - Created [`slides/demo.md`](../slides/demo.md) structured strictly for a 30-minute teaching demo (Warm-up 2' → Lead-in 3' → Presentation 10' → Practise 6' → Production 6' → Wrap-up 3').
+  - Added visual Neo-Brutalism array box cells (`.brutal-arr`, `.brutal-cell`, `.brutal-cell-lime`, `.brutal-cell-dim`) in [`slides/styles/brutalism.css`](../slides/styles/brutalism.css) strictly obeying the 5-color palette.
+  - Added `npm run dev:demo` script to [`package.json`](../package.json).
+- **Artifacts & Files Updated**:
+  - [`slides/demo.md`](../slides/demo.md), [`slides/styles/brutalism.css`](../slides/styles/brutalism.css), [`package.json`](../package.json), [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build slides/demo.md` and pushed to `origin/main`.

@@ -226,3 +226,36 @@
 .brutal-step-lime {
   background: var(--brutal-lime);
 }
+
+/* Hộp mảng trực quan cho animation thuật toán (chỉ dùng bảng 5 màu chuẩn) */
+.brutal-arr {
+  display: inline-flex;
+  gap: 0.35rem;
+  vertical-align: middle;
+  margin: 0.2rem 0.35rem;
+}
+
+.brutal-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.35rem;
+  height: 2.2rem;
+  padding: 0 0.35rem;
+  background: var(--brutal-white);
+  color: var(--brutal-ink);
+  border: 2px solid var(--brutal-ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 800;
+  font-size: 1.15rem;
+}
+
+.brutal-cell-lime {
+  background: var(--brutal-lime);
+  box-shadow: 2px 2px 0 var(--brutal-ink);
+}
+
+.brutal-cell-dim {
+  opacity: 0.32;
+  text-decoration: line-through;
+}
