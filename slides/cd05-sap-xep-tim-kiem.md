@@ -44,7 +44,7 @@ layout: cover
   <p><strong>Ví dụ:</strong> Xếp điểm giảm dần, bằng điểm thì tên tăng dần:</p>
 </div>
 
-```python
+```python {1-3|2|3|all}
 students = [(9, "Binh"), (10, "An"), (9, "Anh")]
 students.sort(key=lambda x: (-x[0], x[1]))
 # Kết quả: [(10, 'An'), (9, 'Anh'), (9, 'Binh')]
@@ -62,7 +62,7 @@ students.sort(key=lambda x: (-x[0], x[1]))
   </ul>
 </div>
 
-```python
+```python {1-4|2|4|all}
 from bisect import bisect_left, bisect_right
 a = [1, 2, 2, 2, 5]
 # Đếm số lần xuất hiện của số 2:
@@ -71,14 +71,27 @@ count_2 = bisect_right(a, 2) - bisect_left(a, 2)  # 4 - 1 = 3
 
 ---
 
+# 3. PRESENTATION (ANIMATION Ý 2): BISECT_LEFT(A, 2)
+
+<p>Tìm vị trí đầu tiên <code>≥ 2</code> trong <code>a = [1, 2, 2, 2, 5]</code> (<code>l = 0, r = 5</code>):</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">Bước 1: l=0, r=5 → mid = 2 → a[2] = 2 ≥ 2 → thu hẹp r = 2</div>
+  <div v-click class="brutal-step">Bước 2: l=0, r=2 → mid = 1 → a[1] = 2 ≥ 2 → thu hẹp r = 1</div>
+  <div v-click class="brutal-step">Bước 3: l=0, r=1 → mid = 0 → a[0] = 1 &lt; 2 → tăng l = 1</div>
+  <div v-click class="brutal-step brutal-step-lime">l == r == 1 → Dừng! bisect_left(a, 2) = 1 (tương tự bisect_right = 4)</div>
+</div>
+
+---
+
 # 3. PRESENTATION (Ý 3): TÌM KIẾM NHỊ PHÂN TRÊN ĐÁP ÁN
 
 <div class="brutal-card">
   <p><u>Dấu hiệu:</u> Đề hỏi <em>"Nhỏ nhất của lớn nhất"</em> hoặc <em>"Lớn nhất của nhỏ nhất"</em>.</p>
-  <p><strong>Ví dụ:</strong> Chia mảng <code>[7, 2, 5, 10, 8]</code> thành <code>K = 2</code> đoạn để tổng đoạn lớn nhất nhỏ nhất → Đáp án <u>18</u>.</p>
+  <p><strong>Ví dụ:</strong> Chia <code>[7, 2, 5, 10, 8]</code> thành <code>K = 2</code> đoạn để tổng đoạn lớn nhất nhỏ nhất.</p>
 </div>
 
-```python
+```python {1-7|1-2|3-4|5-6|all}
 l, r = max(a), sum(a)
 ans = r
 while l <= r:
@@ -86,6 +99,19 @@ while l <= r:
     if check(mid): ans = mid; r = mid - 1
     else: l = mid + 1
 ```
+
+---
+
+# 3. PRESENTATION (ANIMATION Ý 3): CHIA MẢNG K = 2
+
+<p>Chạy BS on Answer với <code>a = [7, 2, 5, 10, 8]</code> (<code>l = 10, r = 32</code>):</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">mid = 21 → chia [7,2,5] | [10,8] (2 đoạn ≤ 2) → True! ans=21, r=20</div>
+  <div v-click class="brutal-step">mid = 15 → chia [7,2,5] | [10] | [8] (3 đoạn &gt; 2) → False! l=16</div>
+  <div v-click class="brutal-step">mid = 18 → chia [7,2,5] | [10,8] (2 đoạn ≤ 2) → True! ans=18, r=17</div>
+  <div v-click class="brutal-step brutal-step-lime">mid = 16, 17 → đều False → Dừng! KẾT QUẢ: ans = 18</div>
+</div>
 
 ---
 

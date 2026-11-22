@@ -87,3 +87,15 @@
   - `instructions/common/slide-and-pedagogy-rules.md`, `slides/styles/brutalism.css`
   - `slides/cd02-so-hoc.md`, `slides/cd03-mang-prefix-sum.md`, `aidlc-docs/audit.md`
 - **Verification & Gate Status**: Verified `npx slidev build` on `cd02` and `cd03`; pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:24:30Z] — Prompt 7: Add Algorithm Animations to Binary Search Deck (cd05)
+- **Phase / Stage**: `CONSTRUCTION / Slide Animation Update`
+- **User Input**: `"cập nhật slide 2, 3 của phần binary search"`
+- **Clarifications / Decisions**:
+  - Added Shiki line-by-line highlights and `v-click` step-by-step trace animation slides for `bisect_left(a, 2)` and `Binary Search on Answer` in [`slides/cd05-sap-xep-tim-kiem.md`](../slides/cd05-sap-xep-tim-kiem.md).
+- **Artifacts & Files Updated**:
+  - [`slides/cd05-sap-xep-tim-kiem.md`](../slides/cd05-sap-xep-tim-kiem.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build` and pushed to `origin/main`.
