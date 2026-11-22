@@ -195,3 +195,34 @@
 #slidev-goto-dialog {
   display: none !important;
 }
+
+/* Animation minh họa từng bước thuật toán (v-click) */
+.slidev-vclick-target {
+  transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+.slidev-vclick-hidden {
+  opacity: 0 !important;
+  transform: translateY(8px);
+}
+
+.brutal-trace {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+}
+
+.brutal-step {
+  background: var(--brutal-white);
+  border: 2px solid var(--brutal-ink);
+  box-shadow: var(--brutal-shadow-sm);
+  padding: 0.4rem 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.brutal-step-lime {
+  background: var(--brutal-lime);
+}

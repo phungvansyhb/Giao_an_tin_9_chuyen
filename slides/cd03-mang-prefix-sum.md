@@ -45,13 +45,26 @@ layout: cover
   <p>Tổng đoạn <code>[L, R]</code> = <u><code>P[R] - P[L - 1]</code></u> → <strong>O(1)</strong>!</p>
 </div>
 
-```python
-# Ví dụ: A = [2, 5, 1, 4] -> P = [0, 2, 7, 8, 12]
-# Tổng đoạn [2, 4] = P[4] - P[1] = 12 - 2 = 10 (tức 5 + 1 + 4)
+```python {1-4|2-3|4|all}
 pref = [0] * (n + 1)
 for i in range(n):
     pref[i + 1] = pref[i] + a[i]
+ans = pref[r] - pref[l - 1]
 ```
+
+---
+
+# 3. PRESENTATION (ANIMATION): PREFIX SUM A = [2, 5, 1, 4]
+
+<p>Theo dõi mảng <code>pref</code> được xây dựng và trả lời truy vấn <code>[2, 4]</code>:</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">Khởi tạo: pref = [0, 0, 0, 0, 0]</div>
+  <div v-click class="brutal-step">i = 0 (a[0]=2): pref[1] = 0 + 2 = 2  → [0, 2, ...]</div>
+  <div v-click class="brutal-step">i = 1 (a[1]=5): pref[2] = 2 + 5 = 7  → [0, 2, 7, ...]</div>
+  <div v-click class="brutal-step">i = 2, 3:       pref = [0, 2, 7, 8, 12]</div>
+  <div v-click class="brutal-step brutal-step-lime">Truy vấn [2, 4]: pref[4] - pref[1] = 12 - 2 = 10 (5 + 1 + 4)</div>
+</div>
 
 ---
 
@@ -62,8 +75,7 @@ for i in range(n):
   <p><u>Điều kiện:</u> Mảng phải có <strong>số không âm</strong> (hoặc đã sắp xếp).</p>
 </div>
 
-```python
-# Ví dụ: Đoạn con dài nhất có tổng <= S (a[i] >= 0)
+```python {1-8|3|4-6|7|all}
 def longest_subarray(a: list[int], s: int) -> int:
     l = cur = best = 0
     for r, x in enumerate(a):
@@ -76,21 +88,46 @@ def longest_subarray(a: list[int], s: int) -> int:
 
 ---
 
+# 3. PRESENTATION (ANIMATION): HAI CON TRỎ A = [3, 1, 2, 4], S = 5
+
+<p>Tìm đoạn con dài nhất có tổng <code>≤ 5</code>:</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">r=0 (x=3): [3] → cur=3 ≤ 5 → best = 1</div>
+  <div v-click class="brutal-step">r=1 (x=1): [3, 1] → cur=4 ≤ 5 → best = 2</div>
+  <div v-click class="brutal-step">r=2 (x=2): [3, 1, 2] → cur=6 &gt; 5 → co l=1: [1, 2], cur=3 → best = 2</div>
+  <div v-click class="brutal-step brutal-step-lime">r=3 (x=4): [1, 2, 4] → cur=7 &gt; 5 → co l=2: [2, 4]=6 → co l=3: [4], cur=4 → KQ: best = 2</div>
+</div>
+
+---
+
 # 3. PRESENTATION (Ý 3): THUẬT TOÁN KADANE
 
 <div class="brutal-card">
   <p>Tìm đoạn con liên tiếp có <strong>tổng lớn nhất</strong> (kể cả khi mảng có <u>số âm</u>).</p>
-  <p><strong>Ví dụ:</strong> <code>[-2, 1, -3, 4, -1, 2, 1]</code> → Tổng lớn nhất là <u>6</u> (đoạn <code>[4, -1, 2, 1]</code>).</p>
 </div>
 
-```python
+```python {1-5|2|3-4|all}
 def kadane(a: list[int]) -> int:
-    cur = best = a[0]   # Khởi tạo bằng a[0] để xử lý mảng toàn số âm!
+    cur = best = a[0]
     for x in a[1:]:
         cur = max(x, cur + x)
         best = max(best, cur)
     return best
 ```
+
+---
+
+# 3. PRESENTATION (ANIMATION): KADANE A = [-2, 4, -1, 2]
+
+<p>Mỗi bước quyết định: <strong>nối tiếp đoạn cũ</strong> (<code>cur + x</code>) hay <strong>bắt đầu đoạn mới</strong> (<code>x</code>)?</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">Khởi tạo: cur = -2, best = -2</div>
+  <div v-click class="brutal-step">x = 4: max(4, -2+4) = 4 (bắt đầu mới!) → best = 4</div>
+  <div v-click class="brutal-step">x = -1: max(-1, 4-1) = 3 (nối tiếp!) → best = 4</div>
+  <div v-click class="brutal-step brutal-step-lime">x = 2: max(2, 3+2) = 5 (nối tiếp!) → KẾT QUẢ: best = 5</div>
+</div>
 
 ---
 

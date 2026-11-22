@@ -73,3 +73,17 @@
   - [`slides/styles/brutalism.css`](../slides/styles/brutalism.css)
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Committed and pushed to `origin/main`.
+
+---
+
+## [2026-11-22T03:21:30Z] — Prompt 6: Add Step-by-Step Algorithm Execution Animations to Rule & Slides 2–3
+- **Phase / Stage**: `CONSTRUCTION / Algorithm Animation & Pedagogy Rule Update`
+- **User Input**: `"ở slide 2 và 3 cần phải có animation minh họa cách thuật toán chạy, cập nhật rule"`
+- **Clarifications / Decisions**:
+  - Added Rule 6 (Algorithm execution animation via `v-click` & Shiki line highlighting) to [`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md).
+  - Added `.brutal-trace`, `.brutal-step`, and `.slidev-vclick-target` animation CSS in [`slides/styles/brutalism.css`](../slides/styles/brutalism.css).
+  - Added interactive step-by-step `v-click` trace slides + line-by-line code highlights to [`slides/cd02-so-hoc.md`](../slides/cd02-so-hoc.md) and [`slides/cd03-mang-prefix-sum.md`](../slides/cd03-mang-prefix-sum.md).
+- **Artifacts & Files Updated**:
+  - `instructions/common/slide-and-pedagogy-rules.md`, `slides/styles/brutalism.css`
+  - `slides/cd02-so-hoc.md`, `slides/cd03-mang-prefix-sum.md`, `aidlc-docs/audit.md`
+- **Verification & Gate Status**: Verified `npx slidev build` on `cd02` and `cd03`; pushed to `origin/main`.

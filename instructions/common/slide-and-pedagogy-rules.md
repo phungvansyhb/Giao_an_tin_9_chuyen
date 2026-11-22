@@ -16,6 +16,8 @@ Tài liệu này quy định chuẩn sư phạm và hình thức trình bày b�
    - Dùng thẻ `<u>...</u>` (hoặc class `.brutal-u`) để gạch chân nổi bật từ khóa, điều kiện biên, công thức và bẫy hay gặp.
 5. **Bảng màu chuẩn (5 biến màu cố định)**:
    - Chỉ sử dụng đúng 5 biến màu: `--brutal-bg: #F4F1EA` (nền), `--brutal-ink: #0D0D0D` (chữ/viền/bóng), `--brutal-yellow: #FFE500` (tiêu đề), `--brutal-lime: #C4FF00` (nhấn mạnh ý), `--brutal-white: #FFFFFF` (thẻ nội dung).
+6. **Animation minh họa cách thuật toán chạy**:
+   - Các slide trình bày thuật toán (đặc biệt ở phần **3. Presentation**) phải có **animation từng bước** bằng Slidev `v-click` / highlight từng dòng code (`{1|2|...}`) mô phỏng quá trình biến đổi biến, con trỏ, mảng qua từng bước chạy.
 
 ---
 

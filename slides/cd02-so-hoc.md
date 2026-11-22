@@ -48,9 +48,8 @@ layout: cover
   <p><u>Bẫy:</u> Không dùng <code>int(math.sqrt(n))</code> vì sai số với số lớn!</p>
 </div>
 
-```python
+```python {1-6|4|5|6|all}
 import math
-# Ví dụ: N = 36 -> cặp (1,36), (2,18), (3,12), (4,9), (6,6) -> 9 ước
 def count_divisors(n: int) -> int:
     cnt = 0
     for i in range(1, math.isqrt(n) + 1):
@@ -61,6 +60,21 @@ def count_divisors(n: int) -> int:
 
 ---
 
+# 3. PRESENTATION (ANIMATION): ĐẾM ƯỚC N = 36
+
+<p>Chạy thuật toán với <code>N = 36</code> (<code>isqrt(36) = 6</code>) — Bấm để xem từng bước:</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">Bước 1: i = 1 → 36 % 1 == 0 → cặp (1, 36) → cnt = 2</div>
+  <div v-click class="brutal-step">Bước 2: i = 2 → 36 % 2 == 0 → cặp (2, 18) → cnt = 4</div>
+  <div v-click class="brutal-step">Bước 3: i = 3 → 36 % 3 == 0 → cặp (3, 12) → cnt = 6</div>
+  <div v-click class="brutal-step">Bước 4: i = 4 → 36 % 4 == 0 → cặp (4, 9)  → cnt = 8</div>
+  <div v-click class="brutal-step">Bước 5: i = 5 → 36 % 5 != 0 → bỏ qua!</div>
+  <div v-click class="brutal-step brutal-step-lime">Bước 6: i = 6 → i*i == 36 → cộng 1 ước → KẾT QUẢ: cnt = 9</div>
+</div>
+
+---
+
 # 3. PRESENTATION (Ý 2): SÀNG ERATOSTHENES
 
 <div class="brutal-card brutal-card-lime">
@@ -68,7 +82,7 @@ def count_divisors(n: int) -> int:
   <p><u>Mẹo Python:</u> Dùng <code>bytearray</code> + slice nhanh gấp 10× vòng <code>for</code>!</p>
 </div>
 
-```python
+```python {1-7|2-3|4-6|all}
 def sieve(n: int) -> bytearray:
     is_prime = bytearray([1]) * (n + 1)
     is_prime[0] = is_prime[1] = 0
@@ -80,15 +94,27 @@ def sieve(n: int) -> bytearray:
 
 ---
 
+# 3. PRESENTATION (ANIMATION): SÀNG ĐẾN N = 12
+
+<p>Mảng ban đầu: <code>[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]</code> (<code>isqrt(12) = 3</code>):</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">i = 2 (nguyên tố): Gạch bội từ 2² = 4 → gạch [4, 6, 8, 10, 12]</div>
+  <div v-click class="brutal-step">Còn lại: [2, 3, 5, 7, 9, 11]</div>
+  <div v-click class="brutal-step">i = 3 (nguyên tố): Gạch bội từ 3² = 9 → gạch [9, 12]</div>
+  <div v-click class="brutal-step brutal-step-lime">Dừng vì 4 &gt; isqrt(12)! Kết quả: [2, 3, 5, 7, 11]</div>
+</div>
+
+---
+
 # 3. PRESENTATION (Ý 3): PHÂN TÍCH TSNT & ĐỒNG DƯ
 
 <div class="brutal-card">
   <p>Lũy thừa nhanh <code>aᵇ mod M</code> trong Python: dùng sẵn <u><code>pow(a, b, M)</code></u> (<code>O(log b)</code>).</p>
-  <p><u>Ví dụ:</u> <code>pow(2, 1000000000, 10**9 + 7)</code> chạy tức thì!</p>
 </div>
 
-```python
-def factorize(n: int):  # Ví dụ: 60 -> [(2, 2), (3, 1), (5, 1)]
+```python {1-9|3-7|8|all}
+def factorize(n: int):
     res, d = [], 2
     while d * d <= n:
         if n % d == 0:
@@ -96,9 +122,22 @@ def factorize(n: int):  # Ví dụ: 60 -> [(2, 2), (3, 1), (5, 1)]
             while n % d == 0: n //= d; cnt += 1
             res.append((d, cnt))
         d += 1 if d == 2 else 2
-    if n > 1: res.append((n, 1))  # Đừng quên phần dư n > 1!
+    if n > 1: res.append((n, 1))
     return res
 ```
+
+---
+
+# 3. PRESENTATION (ANIMATION): PHÂN TÍCH N = 60
+
+<p>Chạy thuật toán phân tích <code>N = 60</code> thành thừa số nguyên tố:</p>
+
+<div class="brutal-trace">
+  <div v-click class="brutal-step">d = 2: 60 → 30 → 15 (chia hết 2 lần) → thêm (2, 2), còn n = 15</div>
+  <div v-click class="brutal-step">d = 3: 15 → 5 (chia hết 1 lần) → thêm (3, 1), còn n = 5</div>
+  <div v-click class="brutal-step">Kiểm tra d = 5: d*d = 25 &gt; n = 5 → Thoát vòng while!</div>
+  <div v-click class="brutal-step brutal-step-lime">Phần dư n = 5 &gt; 1 → thêm (5, 1). Kết quả: 60 = 2² × 3¹ × 5¹</div>
+</div>
 
 ---
 
