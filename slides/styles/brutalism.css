@@ -28,6 +28,12 @@
   line-height: 1.42 !important;
 }
 
+/* Ghi đè rule mặc định h1 + p (opacity: 0.5, -mt-2) của @slidev/theme-default */
+.slidev-layout h1 + p {
+  opacity: 1 !important;
+  margin-top: 0.25rem;
+}
+
 /* Nhấn mạnh ý quan trọng bằng màu Lime */
 .slidev-layout u,
 .brutal-u {

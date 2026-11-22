@@ -32,13 +32,13 @@ layout: cover
 # 2. TRÒ CHƠI ĐOÁN SỐ
 
 <div class="brutal-card ">
-  <p><strong>Thử thách:</strong> Các em nghĩ trong đầu 1 số bí mật từ <code>1</code> đến <code>1,000,000</code>.</p>
+  <p><strong>Thử thách:</strong> Các em nghĩ trong đầu 1 số bí mật từ <code>1</code> đến <code>100</code>.</p>
   <p>Mỗi lần đoán, em chỉ trả lời: <strong>"Lớn hơn"</strong>, <strong>"Nhỏ hơn"</strong> hoặc <strong>"Đúng rồi"</strong>.</p>
 </div>
 
-<div class="brutal-trace">
-  <div v-click class="brutal-step">Cách 1 (Đoán lần lượt 1, 2, 3...): Tệ nhất mất <code>1,000,000</code> lần!</div>
-  <div v-click class="brutal-step ">Cách 2 (<u>Luôn đoán SỐ Ở GIỮA</u>): Tối đa chỉ mất ĐÚNG <code>20</code> LẦN !</div>
+<div class="brutal-trace mt-8">
+  <div v-click class="brutal-step">Cách 1 (Đoán lần lượt 1, 2, 3...): Tệ nhất mất <code>100</code> lần!</div>
+  <div v-click class="brutal-step ">Cách 2 (<u>Luôn đoán SỐ Ở GIỮA</u>): Tối đa chỉ mất ĐÚNG <code>7</code> LẦN !</div>
 </div>
 
 ---
@@ -46,9 +46,12 @@ layout: cover
 # 3.1. BẢN CHẤT BINARY SEARCH
 
 <div class="brutal-card">
-  <p><u>Nguyên lý:</u> So sánh với phần tử ở giữa <code>mid</code> để <u>loại bỏ ngay một nửa</u> mảng sau mỗi bước.</p>
-  <p><u>Điều kiện tiên quyết:</u> Dữ liệu bắt buộc phải <u>ĐÃ SẮP XẾP</u> (tăng dần hoặc giảm dần)!</p>
+<p><u>Điều kiện áp dụng:</u> Dữ liệu tìm kiếm <u>đã sắp xếp</u> (tăng dần hoặc giảm dần)!</p>
+  <p><u>Nguyên lý:</u> So sánh với <u>phần tử ở giữa</u> để loại bỏ ngay một nửa khoảng tìm kiếm sau mỗi bước.</p>
+  
 </div>
+   
+
 
 | Kích thước `N`  | Tìm tuần tự `O(N)` | Tìm nhị phân `O(log N)` |
 | --------------- | ------------------ | ----------------------- |
@@ -58,53 +61,13 @@ layout: cover
 
 ---
 
-# 3.1. MINH HỌA: TÌM X = 27
-
-<p>Mảng đã sắp xếp: <code>a = [2, 5, 8, 12, 16, 23, 27, 38, 56, 72]</code></p>
-
-<div class="brutal-trace">
-  <div v-click class="brutal-step">
-    B1 (L=0,R=9→M=4)
-    <span class="brutal-arr">
-      <span class="brutal-cell">2</span><span class="brutal-cell">5</span><span class="brutal-cell">8</span><span class="brutal-cell">12</span><span class="brutal-cell brutal-cell-lime">16</span><span class="brutal-cell">23</span><span class="brutal-cell">27</span><span class="brutal-cell">38</span><span class="brutal-cell">56</span><span class="brutal-cell">72</span>
-    </span>
-    16 &lt; 27 → L=5
-  </div>
-  <div v-click class="brutal-step">
-    B2 (L=5,R=9→M=7)
-    <span class="brutal-arr">
-      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell">23</span><span class="brutal-cell">27</span><span class="brutal-cell brutal-cell-lime">38</span><span class="brutal-cell">56</span><span class="brutal-cell">72</span>
-    </span>
-    38 &gt; 27 → R=6
-  </div>
-  <div v-click class="brutal-step">
-    B3 (L=5,R=6→M=5)
-    <span class="brutal-arr">
-      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell brutal-cell-lime">23</span><span class="brutal-cell">27</span><span class="brutal-cell brutal-cell-dim">38</span><span class="brutal-cell brutal-cell-dim">56</span><span class="brutal-cell brutal-cell-dim">72</span>
-    </span>
-    23 &lt; 27 → L=6
-  </div>
-  <div v-click class="brutal-step">
-    B4 (L=6,R=6→M=6)
-    <span class="brutal-arr">
-      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell brutal-cell-dim">23</span><span class="brutal-cell brutal-cell-lime">27</span><span class="brutal-cell brutal-cell-dim">38</span><span class="brutal-cell brutal-cell-dim">56</span><span class="brutal-cell brutal-cell-dim">72</span>
-    </span>
-    27 == 27 → TÌM THẤY!
-  </div>
-  <div v-click class="brutal-step mt-2">
-    Kết luận: Tốn <u>4 bước</u> thay vì 7 bước! Vị trí tìm thấy: <code>index = 6</code>.
-  </div>
-</div>
-
----
-
 # 3.2. GIẢI THUẬT
 
 ```python {1-9|2|3-4|5-6|7-8|all}
 def binary_search(a: list[int], x: int) -> int:
     l, r = 0, len(a) - 1
     while l <= r:
-        mid = (l + r) // 2
+        mid = l + (r - l) // 2
         if a[mid] == x:
             return mid
         elif a[mid] < x: l = mid + 1
@@ -121,6 +84,46 @@ def binary_search(a: list[int], x: int) -> int:
 
 ---
 
+# 3.3. MINH HỌA
+
+<p class="mt-4">Tìm <code>x=27</code> trên mảng đã sắp xếp sau: <code>a = [2, 5, 8, 12, 16, 23, 27, 38, 56, 72]</code></p>
+
+<div class="brutal-trace">
+  <div v-click="1" class="brutal-step">
+    B1 (L=0,R=9→M=4)
+    <span class="brutal-arr">
+      <span class="brutal-cell">2</span><span class="brutal-cell">5</span><span class="brutal-cell">8</span><span class="brutal-cell">12</span><span class="brutal-cell brutal-cell-lime">16</span><span class="brutal-cell">23</span><span class="brutal-cell">27</span><span class="brutal-cell">38</span><span class="brutal-cell">56</span><span class="brutal-cell">72</span>
+    </span>
+    16 &lt; 27 → L=5
+  </div>
+  <div v-click="2" class="brutal-step">
+    B2 (L=5,R=9→M={{ $clicks >= 3 ? '7' : '?' }})
+    <span class="brutal-arr">
+      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell">23</span><span class="brutal-cell">27</span><span class="brutal-cell" :class="{ 'brutal-cell-lime': $clicks >= 3 }">38</span><span class="brutal-cell">56</span><span class="brutal-cell">72</span>
+    </span>
+    <span v-click="3">38 &gt; 27 → R=6</span>
+  </div>
+  <div v-click="4" class="brutal-step">
+    B3 (L=5,R=6→M=5)
+    <span class="brutal-arr">
+      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell brutal-cell-lime">23</span><span class="brutal-cell">27</span><span class="brutal-cell brutal-cell-dim">38</span><span class="brutal-cell brutal-cell-dim">56</span><span class="brutal-cell brutal-cell-dim">72</span>
+    </span>
+    23 &lt; 27 → L=6
+  </div>
+  <div v-click="5" class="brutal-step">
+    B4 (L=6,R=6→M=6)
+    <span class="brutal-arr">
+      <span class="brutal-cell brutal-cell-dim">2</span><span class="brutal-cell brutal-cell-dim">5</span><span class="brutal-cell brutal-cell-dim">8</span><span class="brutal-cell brutal-cell-dim">12</span><span class="brutal-cell brutal-cell-dim">16</span><span class="brutal-cell brutal-cell-dim">23</span><span class="brutal-cell brutal-cell-lime">27</span><span class="brutal-cell brutal-cell-dim">38</span><span class="brutal-cell brutal-cell-dim">56</span><span class="brutal-cell brutal-cell-dim">72</span>
+    </span>
+    27 == 27 → TÌM THẤY!
+  </div>
+  <div v-click="6" class="brutal-step mt-2">
+    Kết luận: Tốn <u>4 bước</u> thay vì 7 bước! Vị trí tìm thấy: <code>index = 6</code>.
+  </div>
+</div>
+
+---
+
 # 4. BÀI TẬP 1
 
 <div class="brutal-card">
@@ -128,7 +131,7 @@ def binary_search(a: list[int], x: int) -> int:
   <p><strong>Ví dụ:</strong> <code>a = [1, 2, 2, 2, 5, 8]</code>, <code>X = 2</code> → Vị trí đầu tiên là <u><code>index = 1</code></u>.</p>
 </div>
 
-<div class="brutal-trace">
+<div class="brutal-trace mt-8">
   <div v-click class="brutal-step">Bước 1 (Tương tác): Nếu gặp <code>a[mid] == X</code> mà return ngay thì sao? → Có thể bỏ sót phần tử bằng X ở bên trái!</div>
   <div v-click class="brutal-step">Bước 2 (Cách xử lý): Khi <code>a[mid] == X</code> → Lưu <code>ans = mid</code>, rồi ép <code>r = mid - 1</code> để tìm tiếp bên trái!</div>
 </div>
@@ -138,7 +141,7 @@ def binary_search(a: list[int], x: int) -> int:
 # 5. BÀI TẬP 2
 
 <div class="brutal-card">
-  <p><strong>Thử thách (Chặt gỗ EKO — 4 phút suy nghĩ + 2 phút chữa):</strong></p>
+  <p><strong>Thử thách Chặt gỗ:</strong></p>
   <p>Có <code>N ≤ 10⁵</code> cây gỗ cao được cho dưới dạng mảng như sau: <code>h = [20, 15, 10, 17]</code>. Cần thu về ít nhất <code>M = 7</code> mét gỗ khi đặt lưỡi cưa ở độ cao <code>H</code>. Tìm <u>H lớn nhất thỏa mãn điều kiện</u>!</p>
 </div>
 

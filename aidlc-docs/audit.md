@@ -180,3 +180,33 @@
   - [`slides/demo.md`](../slides/demo.md)
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Verified exact 4-step trace with Python and verified `npx slidev build slides/demo.md`.
+
+
+---
+
+## [2026-11-22T11:57:30Z] — Prompt 14: Fix Faded `h1 + p` Paragraph Styling from `@slidev/theme-default`
+- **Phase / Stage**: `CONSTRUCTION / Slide CSS Bug Fix`
+- **User Input**: `"<p class=\"mt-4\"> Mảng đã sắp xếp: <code>a = [2, 5, 8, 12, 16, 23, 27, 38, 56, 72]</code></p> sao đoạn này lại bị mờ vậy"`
+- **Clarifications / Decisions**:
+  - Diagnosed root cause in `node_modules/@slidev/theme-default/styles/layouts.css` lines 2–4: `.slidev-layout h1 + p` applies `@apply -mt-2 opacity-50 mb-4`, causing any `<p>` immediately following `<h1>` to render at 50% opacity.
+  - Added `.slidev-layout h1 + p { opacity: 1 !important; margin-top: 0.25rem; }` in [`slides/styles/brutalism.css`](../slides/styles/brutalism.css) to fix this globally across all decks.
+- **Artifacts & Files Updated**:
+  - [`slides/styles/brutalism.css`](../slides/styles/brutalism.css)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build slides/demo.md` succeeds cleanly.
+
+
+---
+
+## [2026-11-22T12:44:00Z] — Prompt 15: Add Interactive Hidden-M Step at Step 2 in Section 3.3
+- **Phase / Stage**: `CONSTRUCTION / Demo Teaching Deck Interactivity`
+- **User Input**: `"ở phần 3.3 , thêm 1 step ẩn M ở bước 2 để tôi hỏi học sinh"`
+- **Clarifications / Decisions**:
+  - Updated `# 3.3. MINH HỌA` in [`slides/demo.md`](../slides/demo.md) to split Step 2 (`B2`) into two interactive clicks:
+    - Click 2: Shows `B2 (L=5,R=9→M=?)` with active subarray `[23, 27, 38, 56, 72]` (without lime highlight on `38` and without revealing `38 > 27 → R=6`) so the teacher can question students.
+    - Click 3: Reveals `M=7`, highlights `38` with `brutal-cell-lime`, and fades in `38 > 27 → R=6` in place.
+  - Adjusted click indices for `B1` (`1`), `B2` (`2` & `3`), `B3` (`4`), `B4` (`5`), and Conclusion (`6`).
+- **Artifacts & Files Updated**:
+  - [`slides/demo.md`](../slides/demo.md)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build slides/demo.md` and inspected compiled Vue template output.
