@@ -5,6 +5,10 @@
   "description": "Bộ giáo án và slide Slidev phong cách Brutalism ôn thi chuyên Tin lớp 9 vào 10 bằng Python",
   "scripts": {
     "dev:demo": "slidev slides/demo.md --open",
+    "dev:cd00-b1": "slidev slides/cd00-b1-bien-kieu-du-lieu.md --open",
+    "dev:cd00-b2": "slidev slides/cd00-b2-re-nhanh-if-else.md --open",
+    "dev:cd00-b3": "slidev slides/cd00-b3-vong-lap-for-while.md --open",
+    "dev:cd00-b4": "slidev slides/cd00-b4-list-chuoi-ham.md --open",
     "dev:cd01": "slidev slides/cd01-nen-tang-python.md --open",
     "dev:cd02": "slidev slides/cd02-so-hoc.md --open",
     "dev:cd03": "slidev slides/cd03-mang-prefix-sum.md --open",

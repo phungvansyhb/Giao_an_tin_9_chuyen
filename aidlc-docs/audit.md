@@ -272,3 +272,56 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
+
+
+---
+
+## [2026-11-26T15:02:00Z] — Prompt 20: Pedagogical Design Guide for Students Lacking Basic Python Syntax & Data Types
+- **Phase / Stage**: `INCEPTION / Curriculum Adaptation & Pedagogical Consultation`
+- **User Input**: `"Học sinh chưa nắm được các kiến thức căn bản như kiểu dữ liệu , syntax câu lệnh thì phải thiết kế bài giảng như thế nào"`
+- **Clarifications / Decisions**:
+  - Identified gap between current [`giao-an/01-nen-tang-python-va-do-phuc-tap.md`](../giao-an/01-nen-tang-python-va-do-phuc-tap.md) (which assumes prior syntax mastery and starts with Fast I/O & Big-O) and beginner students struggling with data types and statement syntax.
+  - Proposed a structured beginner-oriented instructional design aligned with the repo's 6-part lesson standard ([`instructions/common/slide-and-pedagogy-rules.md`](../instructions/common/slide-and-pedagogy-rules.md)):
+    1. Core principles: Cognitive load separation (syntax first, algorithms later), PRIMM scaffolding (`Predict → Run → Investigate → Modify → Make`), concrete mental models + hand-trace tables, micro-cycles, and error-driven learning.
+    2. Adapted 6-part lesson flow (`Warm-up`, `Lead-in`, `Presentation`, 3-tier `Practise`, low-algorithm `Production`, Cheat-sheet `Wrap-up`).
+    3. Proposed 4-session **"Chuyên đề 0: Tiền Nền Tảng Python"** bridge module before Chuyên đề 1.
+    4. Common teaching pitfalls to avoid and concrete next-step options to generate full lesson plans, Slidev decks, or interactive Colab PRIMM notebooks.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Consultation response provided; no curriculum source files modified pending user decision on whether to build Chuyên đề 0.
+
+
+---
+
+## [2026-11-26T15:33:00Z] — Prompt 21: Create Full 4-Session Chuyên Đề 0 (Tiền Nền Tảng Python) — Lesson Plan, 4 Slidev Decks & 4 PRIMM Colab Notebooks
+- **Phase / Stage**: `CONSTRUCTION / Chuyên Đề 0 (4 Beginner Bridge Sessions)`
+- **User Input**: `"soạn 4 bài luôn "`
+- **Clarifications / Decisions**:
+  - Built the complete 4-session beginner bridge module (**Chuyên đề 0: Tiền Nền Tảng Python**) designed for 9th-grade students who lack foundational data types & Python syntax before entering Chuyên đề 1:
+    - **Buổi 0.1**: Biến, 4 kiểu dữ liệu gốc (`int`, `float`, `str`, `bool`), bộ ba phép chia (`/`, `//`, `%`), `input()` / `print()` & ép kiểu `int()`.
+    - **Buổi 0.2**: Rẽ nhánh (`if/elif/else`), so sánh (`==`, `!=`, `<`, `<=`), logic (`and`, `or`, `not`), quy tắc dấu `:` / thụt lề 4 ô, và cẩm nang đọc 4 lỗi đỏ (`SyntaxError`, `IndentationError`, `TypeError`, `NameError`).
+    - **Buổi 0.3**: Vòng lặp `for` + `range()`, 3 khuôn mẫu vàng (Tổng/Tích, Đếm, Max/Min), `while` tách chữ số, `break`/`continue`.
+    - **Buổi 0.4**: Danh sách (`list`), chuỗi (`str`), hàm (`def` & `return` vs `print`), và cột mốc **chinh phục lại Bài 1 Đề Test Đầu Vào**.
+  - All 4 Slidev decks strictly obey the 6-part lesson flow, 5-color Neo-Brutalism palette, `3.1.`/`3.x. MINH HỌA:` headings, Đúng/Sai comparisons, and `v-click` trace animations.
+  - All 4 Google Colab notebooks follow the **PRIMM** model (`Predict & Run` → `Fix & Modify` → `Guided Comment-to-Code` → `Independent Production` → `Personal Cheat-Sheet & 5 BTVN`) with automatic `assert` PASS checks.
+- **Artifacts & Files Updated**:
+  - Created [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md)
+  - Created [`slides/cd00-b1-bien-kieu-du-lieu.md`](../slides/cd00-b1-bien-kieu-du-lieu.md), [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md), [`slides/cd00-b3-vong-lap-for-while.md`](../slides/cd00-b3-vong-lap-for-while.md), [`slides/cd00-b4-list-chuoi-ham.md`](../slides/cd00-b4-list-chuoi-ham.md)
+  - Created [`giao-an/tien-nen-tang/buoi-01-bien-kieu-du-lieu.ipynb`](../giao-an/tien-nen-tang/buoi-01-bien-kieu-du-lieu.ipynb), [`buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb), [`buoi-03-vong-lap-for-while.ipynb`](../giao-an/tien-nen-tang/buoi-03-vong-lap-for-while.ipynb), [`buoi-04-list-chuoi-ham.ipynb`](../giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb)
+  - Updated [`package.json`](../package.json), [`giao-an/00-tong-quan-lo-trinh.md`](../giao-an/00-tong-quan-lo-trinh.md), [`README.md`](../README.md), [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**:
+  - Verified all 4 Slidev decks compile cleanly with `npx slidev build` (0 errors).
+  - Executed Python verification script validating all 30 `assert` cells and all Predict & Run demo cells across all 4 Colab notebooks (100% PASS).
+  - Verified all 17 relative Markdown links in `giao-an/00b-tien-nen-tang-python.md` exist.
+
+
+---
+
+## [2026-11-26T15:34:00Z] — Prompt 22: Commit and Push Chuyên Đề 0 (4 Beginner Bridge Sessions) to GitHub
+- **Phase / Stage**: `OPERATIONS / Git Commit & Push`
+- **User Input**: `"commit và push"`
+- **Clarifications / Decisions**:
+  - Staged and committed Chuyên đề 0 (`giao-an/00b-tien-nen-tang-python.md`, 4 Slidev decks `slides/cd00-b1..b4*.md`, 4 PRIMM Colab notebooks under `giao-an/tien-nen-tang/`), updated `package.json`, `giao-an/00-tong-quan-lo-trinh.md`, `README.md`, and `aidlc-docs/audit.md`, then pushed to `origin/main`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.

@@ -20,6 +20,7 @@
 
 | Chuyên đề | Số buổi | Nội dung cốt lõi |
 |---|---|---|
+| **CĐ 0: Tiền nền tảng Python *(tùy chọn đệm)*** | Buổi 0.1 – 0.4 | Dành cho HS chưa vững cú pháp: Biến/kiểu dữ liệu, `if/elif/else` & đọc lỗi, `for/while` & 3 khuôn mẫu vàng, `list`/`str`/`def` ([`00b-tien-nen-tang-python.md`](00b-tien-nen-tang-python.md)) |
 | **CĐ 1: Nền tảng Python & Độ phức tạp** | Buổi 1 – 2 | Ôn nhanh cú pháp, Fast I/O, đọc/ghi file `.INP`/`.OUT`, đánh giá $O(N)$ cho Python (~$10^6$–$10^7$ phép/giây) |
 | **CĐ 2: Số học & Toán học** | Buổi 3 – 5 | ƯCLN/BCNN, kiểm tra nguyên tố $\sqrt{N}$, Sàng Eratosthenes, phân tích TSNT, đồng dư & lũy thừa nhị phân |
 | **CĐ 3: Mảng, Prefix Sum & Hai con trỏ** | Buổi 6 – 8 | Mảng đánh dấu/tần suất, mảng cộng dồn 1D/2D, mảng hiệu, hai con trỏ, cửa sổ trượt |
