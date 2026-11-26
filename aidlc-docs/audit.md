@@ -242,3 +242,33 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
+
+
+---
+
+## [2026-11-26T12:26:00Z] — Prompt 18: Expand Teacher Guide & Colab Notebook with Step-by-Step Algorithm Construction
+- **Phase / Stage**: `CONSTRUCTION / Pedagogical Solution & Algorithm Construction Refinement`
+- **User Input**: `"cách giải của bạn xúc tích quá, chưa mang tính xây dựng thuật toán , đặc biệt là bài 2, bài 3 , bài 4 cũng vậy"`
+- **Clarifications / Decisions**:
+  - Replaced terse/trick-heavy solutions (`bytearray` slice assignment, compact 1-cell dump) with full step-by-step pedagogical algorithm construction across all 4 problems:
+    - **Bài 1**: Common sorting/duplicate trap → 2-pass intuitive approach → 1-pass $O(N)$ upgrade.
+    - **Bài 2**: Subtask 1 brute-force divisor counting $O(R^2)$ → Subtask 2 paired divisor counting $O((R-L)\sqrt{R})$ → Mathematical proof ($X$ has 3 divisors $\iff X = p^2$ with $p$ prime) → Readable explicit-loop Sieve of Eratosthenes + `math.isqrt`.
+    - **Bài 3**: Brute-force $O(N^2)$ → Prefix Sum array $P$ → Modular arithmetic equivalence $(P[j] - P[i]) \vdots K \iff P[j] \bmod K = P[i] \bmod K$ + hand-traced table explaining `{0: 1}` → Intermediate explicit-`P` code → Space-optimized $O(N)$ code.
+    - **Bài 4**: Greedy counterexamples (`[10, 1, 1, 10]`, `[5, 6, 5]`) → Recursive 2-choice backtracking $O(2^N)$ (Subtask 1) → Explicit `dp[0..N]` array with hand-traced table (Subtask 2) → $O(1)$ space optimization.
+- **Artifacts & Files Updated**:
+  - Updated [`giao-an/test-dau-vao/de-test-dau-vao.md`](../giao-an/test-dau-vao/de-test-dau-vao.md)
+  - Updated [`giao-an/test-dau-vao/cham-bai-va-dap-an-gv.ipynb`](../giao-an/test-dau-vao/cham-bai-va-dap-an-gv.ipynb)
+  - Updated [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Executed all code cells of `cham-bai-va-dap-an-gv.ipynb` in Python 3; verified all progressive versions (`subtask1`, intermediate, and `ref`) agree and pass full 20.0/20.0 test suite well under the 1.5s limit.
+
+
+---
+
+## [2026-11-26T12:33:20Z] — Prompt 19: Commit and Push Step-by-Step Algorithm Construction Updates
+- **Phase / Stage**: `OPERATIONS / Git Commit & Push`
+- **User Input**: `"commit và push"`
+- **Clarifications / Decisions**:
+  - Committed the expanded step-by-step algorithm construction guides and readable teaching code in `giao-an/test-dau-vao/de-test-dau-vao.md` and `giao-an/test-dau-vao/cham-bai-va-dap-an-gv.ipynb`, along with updated `aidlc-docs/audit.md`, then pushed to `origin/main`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
