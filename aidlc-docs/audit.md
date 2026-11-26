@@ -210,3 +210,35 @@
   - [`slides/demo.md`](../slides/demo.md)
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Verified `npx slidev build slides/demo.md` and inspected compiled Vue template output.
+
+
+---
+
+## [2026-11-26T11:56:00Z] — Prompt 16: Create 4-Problem Diagnostic Placement Test for Google Colab
+- **Phase / Stage**: `CONSTRUCTION / Diagnostic Placement Test (Google Colab)`
+- **User Input**: `"tôi sẽ dạy học sinh lớp 9 ôn thi chuyên tin vào lớp 10 , buổi đầu tiên tôi muốn test trình độ của em xem đang ở mức nào , tạo cho tôi 1 đề test gồm 4 bài , tôi sẽ tạo trên google colab"`
+- **Clarifications / Decisions**:
+  - Designed a 4-problem, 20-point progressive placement test (60–90 minutes) aligned with the 10-topic curriculum in [`giao-an/00-tong-quan-lo-trinh.md`](../giao-an/00-tong-quan-lo-trinh.md):
+    1. **Bài 1 — Thống kê điểm thi (`bai1`)**: Basic Python, loops, distinct second maximum, edge cases (CĐ 1).
+    2. **Bài 2 — Số tam ước (`bai2`)**: Number theory ($X = p^2$), Sieve of Eratosthenes up to $10^6$, `math.isqrt` (CĐ 2).
+    3. **Bài 3 — Đoạn con chia hết cho $K$ (`bai3`)**: Prefix Sum + remainder frequency map (`dict`), optimizing $O(N^2) \to O(N)$ (CĐ 3 & CĐ 4).
+    4. **Bài 4 — Thu thập đá quý (`bai4`)**: Avoiding greedy traps, negative values, Backtracking $O(2^N)$ $\to$ 1D DP $O(N)$ (CĐ 7 & CĐ 8).
+  - Generated ready-to-upload Google Colab notebooks for both students (with sample `assert` checks) and teachers (with reference solutions, subtask-based automated grader, `SIGALRM` TLE guard, and 4-level placement classification).
+- **Artifacts & Files Updated**:
+  - Created [`giao-an/test-dau-vao/de-test-dau-vao.md`](../giao-an/test-dau-vao/de-test-dau-vao.md)
+  - Created [`giao-an/test-dau-vao/de-test-dau-vao-hoc-sinh.ipynb`](../giao-an/test-dau-vao/de-test-dau-vao-hoc-sinh.ipynb)
+  - Created [`giao-an/test-dau-vao/cham-bai-va-dap-an-gv.ipynb`](../giao-an/test-dau-vao/cham-bai-va-dap-an-gv.ipynb)
+  - Updated [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Executed all cells of both Colab notebooks in Python 3 (20.0/20.0 on reference solutions, max test runtime 50.7ms), cross-checked Bài 2–4 against brute-force oracles, and verified `TLE`/`RE` error handling in the automated grader.
+
+
+---
+
+## [2026-11-26T11:57:30Z] — Prompt 17: Commit and Push Google Colab Placement Test to GitHub
+- **Phase / Stage**: `OPERATIONS / Git Commit & Push`
+- **User Input**: `"commit và push"`
+- **Clarifications / Decisions**:
+  - Staged and committed the 4-problem diagnostic placement test (`de-test-dau-vao.md`, `de-test-dau-vao-hoc-sinh.ipynb`, `cham-bai-va-dap-an-gv.ipynb`) and updated `aidlc-docs/audit.md`, then pushed to `origin/main`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
