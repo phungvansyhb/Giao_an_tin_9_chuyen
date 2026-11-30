@@ -22,8 +22,7 @@ layout: cover
 <div class="brutal-card brutal-card-lime">
   <ul>
     <li>Chào mừng các em đến với <u>Buổi 0.1 — Khởi động Python từ con số 0</u>!</li>
-    <li><strong>Nguyên tắc lớp học:</strong> Không ngại chữ đỏ (lỗi) — <u>sai là để hiểu máy tính nghĩ gì</u>.</li>
-    <li><strong>Khởi động ngay:</strong> Mở Google Colab <code>buoi-01-bien-kieu-du-lieu.ipynb</code> → chọn <u>Save a copy in Drive</u> và bấm chạy ô đầu tiên!</li>
+    <li>Mục tiêu bài này là giúp em nắm được cách khai báo biến, làm sao chọn đúng kiểu dữ liệu, cách nhập , xuất dữ liệu</li>
   </ul>
 </div>
 
@@ -46,7 +45,7 @@ layout: cover
 # 3.1. BIẾN & PHÉP GÁN (=)
 
 <div class="brutal-card">
-  <p>Dấu <code>=</code> trong Python là <u>PHÉP GÁN (đặt giá trị vào hộp)</u>, không phải dấu bằng toán học!</p>
+  <p>Dấu <code>=</code> trong Python là <u>PHÉP GÁN</u></p>
   <p><strong>Quy tắc đặt tên biến:</strong> Chỉ dùng chữ, số, <code>_</code>; <u>không bắt đầu bằng số</u>; <u>không có dấu cách</u>.</p>
 </div>
 
@@ -87,7 +86,7 @@ print(x, y)
 
 # 3.2. 4 KIỂU DỮ LIỆU GỐC TRONG PYTHON
 
-| Kiểu | Tên tiếng Việt | Ví dụ | Lưu ý bắt buộc |
+| Kiểu | Tên | Ví dụ | Lưu ý bắt buộc |
 |---|---|---|---|
 | `int` | Số nguyên | `10`, `-5`, `0` | Không có dấu chấm thập phân |
 | `float` | Số thực | `3.14`, `7.5` | Dùng dấu <u>chấm `.`</u> (không dùng `,`) |
@@ -193,7 +192,7 @@ print(f"Đáp án: {a + 1}")
 
 ---
 
-# 6. WRAP-UP: TỜ PHAO & BTVN
+# 6. WRAP-UP: BTVN
 
 <div class="brutal-card brutal-card-lime">
   <ul>

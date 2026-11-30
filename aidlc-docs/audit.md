@@ -325,3 +325,72 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md)
 - **Verification & Gate Status**: Staging, committing, and pushing to `origin/main`.
+
+
+---
+
+## [2026-11-30T13:34:30Z] — Prompt 23: Add Function Declaration (`def` / `return`) to Chuyên Đề 0 Buổi 2
+- **Phase / Stage**: `CONSTRUCTION / Chuyên Đề 0 Buổi 2 Curriculum Update`
+- **User Input**: `"thêm cách khai báo hàm vào bài 2 "`
+- **Clarifications / Decisions**:
+  - Added function declaration (`def ten_ham(tham_so):` + `return` + calling functions + `return` vs `print` note for Colab `assert` checks) into Buổi 2 across slide deck, lesson plan, and PRIMM Colab notebook so students understand `def` before solving Phần B–E exercises.
+  - Added slides `# 3.4. CÁCH KHAI BÁO HÀM (DEF)` and `# 3.4. MINH HỌA: CHẠY HÀM GIA_VE(10)` (with Shiki line highlights and `v-click` trace animation) and renumbered `# 3.5. CẨM NANG ĐỌC 4 LỖI ĐỎ PHỔ BIẾN` in [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md).
+  - Synced [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md) (Buổi 0.2 Presentation & Wrap-up) and added Predict & Run cell `A3` + cheat-sheet bullet in [`giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb).
+- **Artifacts & Files Updated**:
+  - [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md)
+  - [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md)
+  - [`giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified `npx slidev build slides/cd00-b2-re-nhanh-if-else.md` and validated JSON + Python execution of new Colab cell `A3`.
+
+
+---
+
+## [2026-11-30T13:36:30Z] — Prompt 24: Reorder Function Declaration (`def`) Before `if/elif/else` in Buổi 2
+- **Phase / Stage**: `CONSTRUCTION / Chuyên Đề 0 Buổi 2 Ordering Refinement`
+- **User Input**: `"cho phần hàm lên trước câu điều kiện if/else chứ"`
+- **Clarifications / Decisions**:
+  - Moved function declaration (`def` / `return`) ahead of comparison operators and `if/elif/else` across slide deck, lesson plan, and Colab notebook.
+  - Updated the function example to `tinh_tien_ve(so_ve)` (pure arithmetic from Buổi 1, no `if/else` dependency) so there is zero forward reference before `if/else` is introduced.
+  - Renumbered Presentation slides in [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md) to: `3.1. CÁCH KHAI BÁO HÀM (DEF)` (+ `3.1. MINH HỌA`) → `3.2. PHÉP SO SÁNH` → `3.3. CÚ PHÁP IF / ELIF / ELSE` (+ `3.3. MINH HỌA`) → `3.4. TOÁN TỬ LOGIC` → `3.5. CẨM NANG ĐỌC 4 LỖI ĐỎ`.
+- **Artifacts & Files Updated**:
+  - [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md)
+  - [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md)
+  - [`giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified Colab notebook JSON & cell `A1` execution and `npx slidev build slides/cd00-b2-re-nhanh-if-else.md`.
+
+
+---
+
+## [2026-11-30T13:46:30Z] — Prompt 25: Add Type Hint Function Declaration Syntax to Buổi 2
+- **Phase / Stage**: `CONSTRUCTION / Chuyên Đề 0 Buổi 2 Function Syntax Enhancement`
+- **User Input**: `"ở phần khai báo hàm cho thêm cả kiểu khai báo type hint nữa"`
+- **Clarifications / Decisions**:
+  - Added dedicated slide `# 3.1. KHAI BÁO HÀM CÓ TYPE HINT (GỢI Ý KIỂU)` in [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md) comparing basic `def` vs type-hinted `def` (`tham_so: kieu` and `-> kieu`) using `tinh_tien_ve(so_ve: int) -> int` and `chao(ten: str) -> str`, plus quick reading guide for `int`, `float`, `str`, `bool`, `None`.
+  - Synced Type Hint examples into [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md) (Buổi 0.2 Presentation item 1) and updated cell `A1` in [`giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb) to use `def tinh_tien_ve(so_ve: int) -> int:`.
+- **Artifacts & Files Updated**:
+  - [`slides/cd00-b2-re-nhanh-if-else.md`](../slides/cd00-b2-re-nhanh-if-else.md)
+  - [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md)
+  - [`giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb`](../giao-an/tien-nen-tang/buoi-02-re-nhanh-if-else.ipynb)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified Colab notebook JSON & `A1` execution and `npx slidev build slides/cd00-b2-re-nhanh-if-else.md`.
+
+
+---
+
+## [2026-11-30T14:16:00Z] — Prompt 26: Add List CRUD Operations (Add, Update, Delete) to Section 3.2 of Buổi 4
+- **Phase / Stage**: `CONSTRUCTION / Chuyên Đề 0 Buổi 4 List Operations Enhancement`
+- **User Input**: `"Phần thao tác trên list trên phần thêm , sửa, xóa list"`
+- **Clarifications / Decisions**:
+  - Added two slides in section `3.2` of [`slides/cd00-b4-list-chuoi-ham.md`](../slides/cd00-b4-list-chuoi-ham.md):
+    - `# 3.2. THAO TÁC TRÊN LIST: THÊM, SỬA, XÓA` — cumulative reference table covering `append`, `insert`, index assignment `a[i] = ...`, `pop(i)`/`pop()`, `remove(x)`, plus `ValueError`/`IndexError` guard note.
+    - `# 3.2. MINH HỌA: THÊM, SỬA, XÓA TỪNG BƯỚC` — interactive `v-click` visual array-box animation showing each mutation step.
+  - Renamed the existing traversal slide to `# 3.2. DUYỆT LIST (2 CÁCH)`.
+  - Synced Thêm–Sửa–Xóa list operations into [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md) and cell `A1` of [`giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb`](../giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb).
+- **Artifacts & Files Updated**:
+  - [`slides/cd00-b4-list-chuoi-ham.md`](../slides/cd00-b4-list-chuoi-ham.md)
+  - [`giao-an/00b-tien-nen-tang-python.md`](../giao-an/00b-tien-nen-tang-python.md)
+  - [`giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb`](../giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb)
+  - [`aidlc-docs/audit.md`](audit.md)
+- **Verification & Gate Status**: Verified exact list mutation states in Python, Colab notebook JSON & cell `A1`, and `npx slidev build slides/cd00-b4-list-chuoi-ham.md`.

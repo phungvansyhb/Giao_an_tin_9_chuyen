@@ -1,6 +1,6 @@
 ---
 theme: default
-title: "CĐ 00 - Buổi 4: Danh Sách (list), Chuỗi (str) & Hàm (def)"
+title: "CĐ 00 - Buổi 4: Danh Sách (list)  Chuỗi (str) "
 highlighter: shiki
 transition: none
 colorSchema: light
@@ -9,15 +9,15 @@ layout: cover
 
 <div class="brutal-badge">CHUYÊN ĐỀ 00 • BUỔI 0.4</div>
 
-# DANH SÁCH (LIST), CHUỖI & HÀM (DEF)
+# DANH SÁCH (LIST) và CHUỖI
 
 <div class="brutal-card">
-  Tiền nền tảng Python 3 • Chinh phục lại <u>Bài 1 Đề Test Đầu Vào</u>!
+  <a href="https://colab.research.google.com/github/phungvansyhb/Giao_an_tin_9_chuyen/blob/main/giao-an/tien-nen-tang/buoi-04-list-chuoi-ham.ipynb">Link bài thực hành Collab</a>
 </div>
 
 ---
 
-# 1. WARM-UP: BẮT LỖI VÒNG LẶP BUỔI 3
+# 1. WARM-UP
 
 <div class="brutal-card">
   <p><strong>Khởi động 3 phút:</strong> Tìm lỗi sai trong 3 đoạn code sau:</p>
@@ -33,7 +33,7 @@ layout: cover
 
 # 2. LEAD-IN: LƯU ĐIỂM CỦA CẢ LỚP 40 BẠN?
 
-<div class="brutal-card brutal-card-lime">
+<div class="brutal-card">
   <p><strong>Tình huống:</strong> Lưu điểm 3 bạn thì tạo <code>d1, d2, d3</code>.</p>
   <p>Nhưng lưu điểm <strong>40 bạn</strong> (hoặc <strong>10.000 số</strong> trong đề thi) thì không thể đặt 10.000 tên biến!</p>
 </div>
@@ -42,11 +42,12 @@ layout: cover
 
 ---
 
-# 3.1. DANH SÁCH (LIST) & CHỈ SỐ TỪ 0
+# 3.1. DANH SÁCH (LIST)
 
-<p>Cho <code>a = [45, 90, 80, 50]</code> (độ dài <code>len(a) == 4</code>):</p>
+<p>Cho <code>a = [45, 90, 80, 50]</code></p>
 
 <div class="brutal-trace mt-3">
+  <div class="brutal-step">Độ dài của mảng (length) <code> len(a)</code> </div>
   <div class="brutal-step">
     Chỉ số (index):
     <span class="brutal-arr">
@@ -63,22 +64,75 @@ layout: cover
   </div>
 </div>
 
-<div class="brutal-warn mt-4">
+<div class="mt-4">
   Bẫy hay gặp: Truy cập <code>a[4]</code> sẽ báo <u><code>IndexError: list index out of range</code></u> vì chỉ có chỉ số <code>0, 1, 2, 3</code>!
 </div>
 
 ---
 
-# 3.2. THAO TÁC & 2 CÁCH DUYỆT LIST
+# 3.2. THAO TÁC TRÊN LIST: THÊM, SỬA, XÓA
+
+<p>Bắt đầu với <code>a = [10, 25, 8]</code>:</p>
+
+| Nhóm | Lệnh Python | Ý nghĩa | Kết quả |
+|---|---|---|---|
+| **Thêm** | `a.append(40)` | <u>Thêm vào cuối</u> list | `[10, 25, 8, 40]` |
+| **Thêm** | `a.insert(1, 99)` | <u>Chèn</u> `99` vào vị trí `1` | `[10, 99, 25, 8, 40]` |
+| **Sửa** | `a[0] = 5` | <u>Gán lại</u> giá trị ở vị trí `0` | `[5, 99, 25, 8, 40]` |
+| **Xóa** | `a.pop(1)` | <u>Xóa theo chỉ số</u> (`pop()` xóa cuối) | `[5, 25, 8, 40]` |
+| **Xóa** | `a.remove(25)` | <u>Xóa theo giá trị</u> đầu tiên gặp | `[5, 8, 40]` |
+
+<div class="brutal-warn mt-3">
+  Lưu ý: <code>a.remove(x)</code> báo <u><code>ValueError</code></u> nếu <code>x</code> không có trong list; <code>a.pop(i)</code> báo <code>IndexError</code> nếu <code>i</code> vượt biên!
+</div>
+
+---
+
+# 3.2. MINH HỌA: THÊM, SỬA, XÓA TỪNG BƯỚC
+
+<p>Bắt đầu: <code>a = [10, 25, 8]</code></p>
+
+<div class="brutal-trace mt-3">
+  <div v-click class="brutal-step">
+    <code>a.append(40)</code> →
+    <span class="brutal-arr">
+      <span class="brutal-cell">10</span><span class="brutal-cell">25</span><span class="brutal-cell">8</span><span class="brutal-cell brutal-cell-lime">40</span>
+    </span>
+    (Thêm cuối)
+  </div>
+  <div v-click class="brutal-step">
+    <code>a[1] = 99</code> →
+    <span class="brutal-arr">
+      <span class="brutal-cell">10</span><span class="brutal-cell brutal-cell-lime">99</span><span class="brutal-cell">8</span><span class="brutal-cell">40</span>
+    </span>
+    (Sửa phần tử ở index 1)
+  </div>
+  <div v-click class="brutal-step">
+    <code>a.pop()</code> →
+    <span class="brutal-arr">
+      <span class="brutal-cell">10</span><span class="brutal-cell">99</span><span class="brutal-cell">8</span><span class="brutal-cell brutal-cell-dim">40</span>
+    </span>
+    (Xóa cuối → còn 3 phần tử)
+  </div>
+  <div v-click class="brutal-step">
+    <code>a.remove(99)</code> →
+    <span class="brutal-arr">
+      <span class="brutal-cell">10</span><span class="brutal-cell brutal-cell-dim">99</span><span class="brutal-cell">8</span>
+    </span>
+    (Xóa giá trị 99 → còn <code>[10, 8]</code>)
+  </div>
+</div>
+
+---
+
+# 3.2. DUYỆT LIST (2 CÁCH)
 
 <div class="brutal-grid-2">
-  <div class="brutal-card brutal-card-lime">
+  <div class="brutal-card ">
     <h3>CÁCH 1: DUYỆT GIÁ TRỊ (Gọn nhất)</h3>
 
 ```python
-a = [10, 25, 8]
-a.append(40)  # Thêm 40 vào cuối
-
+a = [10, 25, 8, 40]
 for x in a:
     print(x)
 ```
@@ -100,7 +154,7 @@ for i in range(len(a)):
 
 ---
 
-# 3.3. CHUỖI (STR) CƠ BẢN
+# 3.3. CHUỖI CƠ BẢN
 
 <div class="brutal-card">
   <p>Chuỗi <code>s = "Python"</code> giống một <code>list</code> các ký tự: có <u><code>len(s)</code></u>, <u><code>s[0]</code></u>, <u><code>s[-1]</code></u> và duyệt <u><code>for ch in s:</code></u>!</p>
@@ -115,72 +169,26 @@ for ch in s:                   # Duyệt từng ký tự: 'T', 'i', 'n', ...
         dem += 1
 ```
 
-<div class="brutal-warn mt-3">
+<div class="brutal-card mt-3">
   Lưu ý: Chuỗi <u>không sửa 1 ký tự tại chỗ</u> được (<code>s[0] = "A"</code> sẽ báo <code>TypeError</code>)!
 </div>
 
----
-
-# 3.4. HÀM (DEF): RETURN KHÁC GÌ PRINT?
-
-<div class="brutal-warn">
-  Cạm bẫy #1 trên Colab: <code>print()</code> chỉ <u>in ra màn hình</u> (hàm trả về <code>None</code>), còn <u><code>return</code></u> mới trả kết quả cho <code>assert</code> kiểm tra!
-</div>
-
-<div class="brutal-grid-2 mt-4">
-  <div class="brutal-card">
-    <h3>❌ DÙNG PRINT (assert BÁO SAI)</h3>
-
-```python
-def cong(a, b):
-    print(a + b)
-
-kq = cong(3, 4)
-# In 7, nhưng kq == None!
-```
-  </div>
-  <div class="brutal-card brutal-card-lime">
-    <h3>✅ DÙNG RETURN (CHUẨN)</h3>
-
-```python
-def cong(a, b):
-    return a + b
-
-kq = cong(3, 4)
-# kq == 7 -> assert PASS!
-```
-  </div>
-</div>
 
 ---
 
 # 3.4. MINH HỌA: TÌM MAX TRONG LIST SỐ ÂM
 
-<p>Cho <code>a = [-5, -2, -9]</code>. Tại sao <u>KHÔNG ĐƯỢC</u> khởi tạo <code>lon_nhat = 0</code>?</p>
 
-<div class="brutal-trace mt-4">
-  <div v-click class="brutal-step">❌ Nếu đặt <code>lon_nhat = 0</code> → Không có số nào &gt; 0 → Kết quả sai ra <code>0</code> (không nằm trong mảng)!</div>
-  <div v-click class="brutal-step brutal-step-lime">✅ Luôn khởi tạo <u><code>lon_nhat = a[0]</code></u> (= <code>-5</code>)!</div>
-  <div v-click class="brutal-step">Duyệt <code>x = -2</code>: <code>-2 &gt; -5</code> → cập nhật <code>lon_nhat = -2</code></div>
-  <div v-click class="brutal-step">Duyệt <code>x = -9</code>: <code>-9 &gt; -2</code> (Sai) → giữ nguyên <u><code>lon_nhat = -2</code></u>!</div>
+
+<p>Cho <code>a = [-5, -2, -9 , 1, 0, 15]</code>. Tìm số lớn nhất trong mảng ?</p>
+
+<div class="brutal-card mt-2">
+  <p><strong>3. TÌM LỚN NHẤT / NHỎ NHẤT:</strong> Khởi tạo <code>lon_nhat</code> bằng giá trị đầu tiên, mỗi vòng kiểm tra <u><code>if x &gt; lon_nhat: lon_nhat = x</code></u>.</p>
 </div>
 
 ---
 
-# 4. PRACTISE: 3 NẤC PRIMM TRÊN COLAB
-
-<div class="brutal-card brutal-card-lime">
-  <p><strong>Mở Colab <code>buoi-04-list-chuoi-ham.ipynb</code> và làm cùng GV:</strong></p>
-  <ol>
-    <li><strong>Nấc 1 (Predict &amp; Run):</strong> Đoán <code>a[0]</code>, <code>a[-1]</code>, <code>len(a)</code>; xem sự khác nhau giữa <code>print</code> và <code>return</code>.</li>
-    <li><strong>Nấc 2 (Fix 3 Bug kinh điển):</strong> Sửa <code>IndexError</code> (<code>range(len(a)+1)</code>), sửa <code>print</code> thành <code>return</code>, sửa <code>max_val = 0</code> cho mảng âm.</li>
-    <li><strong>Nấc 3 (Dịch comment → code):</strong> Lọc ra danh sách mới chỉ gồm các <u>số dương</u> bằng <code>res = []</code> và <code>res.append(x)</code>.</li>
-  </ol>
-</div>
-
----
-
-# 5. PRODUCTION: CHINH PHỤC LẠI BÀI 1 TEST ĐẦU VÀO!
+# 4. PRACTICE
 
 <div class="brutal-card">
   <p><strong>Thử thách độc lập (35 phút trên Colab):</strong></p>
@@ -191,19 +199,15 @@ kq = cong(3, 4)
   </ol>
 </div>
 
-<div class="brutal-trace mt-3">
-  <div v-click class="brutal-step brutal-step-lime">Gợi ý P3 (2 vòng duyệt): Vòng 1 tìm <code>count_pass</code> &amp; <code>max_score</code>; Vòng 2 tìm số lớn nhất <u>nhỏ hơn hẳn <code>max_score</code></u> (khởi tạo <code>-1</code>)!</div>
-</div>
-
 ---
 
-# 6. WRAP-UP: TỔNG KẾT CHUYÊN ĐỀ 0 & BTVN
+# 5. WRAP-UP
 
-<div class="brutal-card brutal-card-lime">
+<div class="brutal-card">
   <ul>
     <li><u>Cột mốc hoàn thành:</u> Biến/Kiểu → <code>if/elif/else</code> → <code>for/while</code> → <code>list/str/def</code>!</li>
     <li><u>Ghi nhớ:</u> Chỉ số <code>list</code> bắt đầu từ <code>0</code>; khởi tạo max/min bằng <code>a[0]</code>; hàm luôn dùng <u><code>return</code></u>.</li>
-    <li><u>Buổi tiếp theo:</u> Chính thức bước vào <strong>Chuyên đề 1 — Fast I/O &amp; Độ phức tạp</strong>!</li>
+   
   </ul>
 </div>
 

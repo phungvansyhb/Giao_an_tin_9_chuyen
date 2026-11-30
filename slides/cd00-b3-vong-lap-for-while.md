@@ -9,15 +9,15 @@ layout: cover
 
 <div class="brutal-badge">CHUYÊN ĐỀ 00 • BUỔI 0.3</div>
 
-# VÒNG LẶP FOR / WHILE & 3 KHUÔN MẪU VÀNG
+# VÒNG LẶP FOR / WHILE
 
 <div class="brutal-card">
-  Tiền nền tảng Python 3 • Sức mạnh làm <u>1 triệu phép tính trong chớp mắt</u>
+  <a href="https://colab.research.google.com/github/phungvansyhb/Giao_an_tin_9_chuyen/blob/main/giao-an/tien-nen-tang/buoi-03-vong-lap-for-while.ipynb">Link bài thực hành Collab</a>
 </div>
 
 ---
 
-# 1. WARM-UP: ĐỐ NHANH TRUE / FALSE
+# 1. WARM-UP
 
 <div class="brutal-card">
   <p><strong>Khởi động 3 phút:</strong> Cho <code>a = 6</code>, <code>b = 10</code>. Biểu thức nào <code>True</code>, biểu thức nào <code>False</code>?</p>
@@ -33,7 +33,7 @@ layout: cover
 
 # 2. LEAD-IN: KHÔNG THỂ COPY-PASTE 1000 LẦN!
 
-<div class="brutal-card brutal-card-lime">
+<div class="brutal-card ">
   <p><strong>Bài toán:</strong> Tính tổng <code>S = 1 + 2 + 3 + ... + 1000</code> hoặc đếm có bao nhiêu số chia hết cho 3 từ <code>1</code> đến <code>N</code>.</p>
   <p>Gõ từng số bằng tay sẽ mất hàng giờ và dễ sai!</p>
 </div>
@@ -44,11 +44,11 @@ layout: cover
 
 # 3.1. VÒNG LẶP FOR & HÀM RANGE()
 
-<div class="brutal-warn">
-  Quy tắc vàng của <code>range(start, stop, step)</code>: Chạy tới <u><code>stop - 1</code> (KHÔNG BAO GỒM <code>stop</code>)</u>!
+<div class="brutal-card">
+  Quy tắc của hàm <code>range(start, stop, step)</code>: Chạy tới <u><code>stop - 1</code> (KHÔNG BAO GỒM <code>stop</code>)</u>!
 </div>
 
-| Câu lệnh | Các giá trị `i` lần lượt nhận | Ghi chú |
+| Câu lệnh | Các giá trị `i`  | Ghi chú |
 |---|---|---|
 | `range(5)` | `0, 1, 2, 3, 4` | Đúng 5 số, bắt đầu từ `0` |
 | `range(1, 6)` | `1, 2, 3, 4, 5` | Muốn lấy tới `n` → viết <u>`range(1, n + 1)`</u> |
@@ -57,32 +57,28 @@ layout: cover
 
 ---
 
-# 3.2. 3 KHUÔN MẪU VÀNG PHẢI THUỘC LÒNG
+# 3.2. 3 CÁC PATERN VỚI VÒNG LẶP
 
 <div class="brutal-grid-2">
-  <div class="brutal-card brutal-card-lime">
+  <div class="brutal-card ">
     <h3>1. TÍNH TỔNG / TÍCH</h3>
 
 ```python
-tong = 0        # Tích thì = 1!
+tong = 0
 for i in range(1, n + 1):
     tong += i
 ```
   </div>
   <div class="brutal-card">
-    <h3>2. ĐẾM ĐIỀU KIỆN</h3>
+    <h3>2. ĐẾM SỐ LẦN THỎA MÃN ĐIỀU KIỆN</h3>
 
 ```python
 dem = 0
 for i in range(1, n + 1):
-    if i % 3 == 0:
+    if i % 2 == 0:
         dem += 1
 ```
   </div>
-</div>
-
-<div class="brutal-card mt-2">
-  <p><strong>3. TÌM LỚN NHẤT / NHỎ NHẤT:</strong> Khởi tạo <code>lon_nhat</code> bằng giá trị đầu tiên, mỗi vòng kiểm tra <u><code>if x &gt; lon_nhat: lon_nhat = x</code></u>.</p>
 </div>
 
 ---
@@ -110,7 +106,7 @@ print(tong)
 
 <div class="brutal-card">
   <p>Dùng <code>while</code> khi <u>chưa biết trước số lần lặp</u> (chỉ biết điều kiện tiếp tục).</p>
-  <p><strong>Bẫy chết người:</strong> Quên thay đổi biến điều kiện bên trong → <u>Vòng lặp vô tận</u>!</p>
+
 </div>
 
 ```python {1-2|3|4|5|6|all}
@@ -141,7 +137,7 @@ while n > 0:
 # 3.4. BREAK & CONTINUE (ĐIỀU KHIỂN VÒNG LẶP)
 
 <div class="brutal-grid-2">
-  <div class="brutal-card brutal-card-lime">
+  <div class="brutal-card">
     <h3><code>break</code> — THOÁT NGAY</h3>
     <p>Dừng hẳn vòng lặp lập tức (VD: tìm thấy số cần tìm rồi thì thôi không lặp nữa).</p>
 
@@ -167,20 +163,7 @@ for i in range(1, 6):
 
 ---
 
-# 4. PRACTISE: 3 NẤC PRIMM TRÊN COLAB
-
-<div class="brutal-card brutal-card-lime">
-  <p><strong>Mở Colab <code>buoi-03-vong-lap-for-while.ipynb</code> và làm cùng GV:</strong></p>
-  <ol>
-    <li><strong>Nấc 1 (Predict &amp; Run):</strong> Liệt kê các số của <code>range(4)</code>, <code>range(1, 5)</code>, <code>range(10, 0, -3)</code>.</li>
-    <li><strong>Nấc 2 (Fix 3 Bug kinh điển):</strong> Sửa lỗi <code>range(1, n)</code> thiếu <code>n</code>, lỗi đặt <code>tong = 0</code> <u>bên trong <code>for</code></u>, và lỗi đặt <code>tich = 0</code> khi tính giai thừa!</li>
-    <li><strong>Nấc 3 (Dịch comment → code):</strong> Tính tổng các chữ số của <code>n</code> bằng <code>while n &gt; 0</code>.</li>
-  </ol>
-</div>
-
----
-
-# 5. PRODUCTION: HỌC SINH TỰ VIẾT CODE
+# 4. PRACTICE
 
 <div class="brutal-card">
   <p><strong>Thử thách độc lập (30 phút trên Colab — bấm <code>assert</code> kiểm tra PASS):</strong></p>
@@ -195,9 +178,9 @@ for i in range(1, 6):
 
 ---
 
-# 6. WRAP-UP: TỜ PHAO & BTVN
+# 5. WRAP-UP
 
-<div class="brutal-card brutal-card-lime">
+<div class="brutal-card">
   <ul>
     <li><u>Ghi nhớ 1:</u> <code>range(1, n + 1)</code> mới lấy đủ từ <code>1</code> tới <code>n</code>!</li>
     <li><u>Ghi nhớ 2:</u> Biến tích lũy (<code>tong = 0</code>, <code>dem = 0</code>, <code>tich = 1</code>) luôn đặt <u>TRƯỚC</u> vòng lặp.</li>

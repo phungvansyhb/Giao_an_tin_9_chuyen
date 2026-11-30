@@ -122,19 +122,39 @@ def chia_keo(k, m):
 - Hỏi HS: *"Nếu chương trình chỉ chạy thẳng từ trên xuống dưới như Buổi 0.1 thì có tính đúng giá vé được không?"* → Dẫn sang **cấu trúc rẽ nhánh**.
 
 ### 3. Presentation (15' – 40')
-1. **Toán tử so sánh & Kết quả `bool` (`True`/`False`)**:
+1. **Cách khai báo & gọi hàm (`def` và `return`)**:
+   - Hình ảnh trực quan: Hàm giống **1 chiếc máy** — nhận nguyên liệu đầu vào (**tham số**), xử lý bên trong, rồi trả kết quả ra ngoài bằng **`return`**.
+   - Cú pháp chuẩn (chỉ dùng phép tính Buổi 0.1, chưa cần `if/else`):
+     ```python
+     def tinh_tien_ve(so_ve):   # Từ khóa def + tên_hàm(tham_số) + dấu :
+         tong = so_ve * 50000   # Thân hàm thụt lề 4 ô (1 Tab)
+         return tong            # Trả kết quả về nơi gọi và dừng hàm ngay
+
+     tien = tinh_tien_ve(3)     # Gọi hàm → tien = 150000
+     ```
+   - **Khai báo kèm Type Hint (gợi ý kiểu dữ liệu)** — giúp đọc đề & code rõ ràng (rất phổ biến trên LeetCode và bài thi):
+     ```python
+     def tinh_tien_ve(so_ve: int) -> int:   # so_ve kiểu int, hàm trả về kiểu int
+         return so_ve * 50000
+
+     def chao(ten: str) -> str:             # ten kiểu str, hàm trả về kiểu str
+         return "Chao " + ten
+     ```
+     *(Các kiểu thường gặp: `int`, `float`, `str`, `bool`, `None`; nếu hàm không `return` giá trị thì viết `-> None`.)*
+   - **Lưu ý quan trọng khi làm bài trên Colab**: Phân biệt nhanh `return` (trả giá trị để `assert` chấm đúng) với `print()` (chỉ in ra màn hình, hàm trả về `None`).
+2. **Toán tử so sánh & Kết quả `bool` (`True`/`False`)**:
    - `==` (so sánh bằng), `!=` (khác), `<`, `<=`, `>`, `>=`.
    - **Bẫy số 1**: Nhầm `=` (gán) với `==` (so sánh) trong `if`!
-2. **Cú pháp `if`, `if ... else`, `if ... elif ... else`**:
+3. **Cú pháp `if`, `if ... else`, `if ... elif ... else`**:
    - Hai ký hiệu **bắt buộc** của Python:
      1. Dấu hai chấm `:` ở cuối dòng `if`, `elif`, `else`.
      2. **Thụt lề đúng 4 dấu cách (1 phím Tab)** cho các lệnh nằm bên trong nhánh.
    - Trace table với bài xếp loại điểm (`>= 8.0` Giỏi, `>= 6.5` Khá, `>= 5.0` TB, còn lại Yếu): nhấn mạnh **khi 1 nhánh đúng, Python bỏ qua toàn bộ các nhánh `elif`/`else` phía sau**.
-3. **Toán tử logic `and`, `or`, `not`**:
+4. **Toán tử logic `and`, `or`, `not`**:
    - `and`: **cả hai** đều đúng mới đúng (VD: `a >= 0 and a <= 10`, Python còn hỗ trợ `0 <= a <= 10`).
    - `or`: **chỉ cần ít nhất một** điều kiện đúng (VD: `thang == 1 or thang == 3`).
    - `not`: đảo ngược Đúng ↔ Sai.
-4. **Cẩm nang đọc 4 thông báo lỗi cơ bản (xóa sợ chữ đỏ)**:
+5. **Cẩm nang đọc 4 thông báo lỗi cơ bản (xóa sợ chữ đỏ)**:
    - `SyntaxError`: quên dấu `:`, thiếu ngoặc `)`, dùng `=` thay `==`.
    - `IndentationError`: quên thụt lề hoặc thụt lề không đều.
    - `TypeError`: so sánh hoặc cộng `str` với `int` (VD: `"5" > 3`).
@@ -181,7 +201,7 @@ def tinh_tien_dien(k):
 ```
 
 ### 6. Wrap-up & BTVN (110' – 120')
-- **Tờ phao 1 trang**: Khung `if / elif / else`, bảng 6 phép so sánh, `and / or / not`, 4 tên lỗi hay gặp.
+- **Tờ phao 1 trang**: Khung `if / elif / else`, bảng 6 phép so sánh, `and / or / not`, khung khai báo hàm `def ten_ham(tham_so): ... return ...`, và 4 tên lỗi hay gặp.
 - **5 bài BTVN nhỏ**:
   1. Trả về giá trị tuyệt đối của `x` (không dùng `abs()`).
   2. Xếp loại học lực từ điểm trung bình `dtb` (`>= 8.0` → `"Gioi"`, `>= 6.5` → `"Kha"`, `>= 5.0` → `"TB"`, còn lại `"Yeu"`).
@@ -293,7 +313,10 @@ def chu_so_lon_nhat(n):
    - Tạo list: `a = [10, 25, 8, 40]`.
    - **Chỉ số bắt đầu từ `0`**: phần tử đầu là `a[0]`, phần tử cuối là `a[len(a) - 1]` (hoặc `a[-1]`).
    - **Bẫy số 1**: `IndexError` khi truy cập `a[len(a)]` (vượt ngoài biên!).
-   - Thao tác cơ bản: `len(a)`, `a.append(x)` (thêm cuối), đổi giá trị `a[1] = 99`.
+   - **Thao tác Thêm – Sửa – Xóa trên `list`** (bắt đầu từ `a = [10, 25, 8]`):
+     - **Thêm**: `a.append(40)` (thêm cuối → `[10, 25, 8, 40]`), `a.insert(1, 99)` (chèn vào chỉ số `1` → `[10, 99, 25, 8, 40]`).
+     - **Sửa**: `a[0] = 5` (gán lại trực tiếp theo chỉ số → `[5, 99, 25, 8, 40]`).
+     - **Xóa**: `a.pop(1)` (xóa theo chỉ số, `a.pop()` xóa cuối → `[5, 25, 8, 40]`), `a.remove(25)` (xóa theo giá trị đầu tiên gặp → `[5, 8, 40]`), `del a[0]` (xóa tại chỉ số `0`). Lưu ý `remove(x)` báo `ValueError` nếu `x` không tồn tại.
 2. **2 Cách duyệt `list` (và khi nào dùng cách nào)**:
    - **Cách 1 — Duyệt theo giá trị** (gọn nhất khi chỉ cần đọc số):
      ```python
